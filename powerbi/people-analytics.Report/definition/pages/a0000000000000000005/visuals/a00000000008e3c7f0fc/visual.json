@@ -1,0 +1,162 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a00000000008e3c7f0fc",
+  "position": {
+    "x": 1048,
+    "y": 710,
+    "z": 800,
+    "width": 840,
+    "height": 346,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "attrition_drivers"
+                    }
+                  },
+                  "Property": "driver_group"
+                }
+              },
+              "queryRef": "attrition_drivers.driver_group",
+              "nativeQueryRef": "driver_group",
+              "active": true,
+              "displayName": "Group"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "attrition_drivers"
+                    }
+                  },
+                  "Property": "driver"
+                }
+              },
+              "queryRef": "attrition_drivers.driver",
+              "nativeQueryRef": "driver",
+              "active": true,
+              "displayName": "Driver"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "attrition_drivers"
+                    }
+                  },
+                  "Property": "odds_ratio"
+                }
+              },
+              "queryRef": "attrition_drivers.odds_ratio",
+              "nativeQueryRef": "odds_ratio",
+              "active": true,
+              "displayName": "Odds ratio"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "attrition_drivers"
+                    }
+                  },
+                  "Property": "ci_low"
+                }
+              },
+              "queryRef": "attrition_drivers.ci_low",
+              "nativeQueryRef": "ci_low",
+              "active": true,
+              "displayName": "95 % low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "attrition_drivers"
+                    }
+                  },
+                  "Property": "ci_high"
+                }
+              },
+              "queryRef": "attrition_drivers.ci_high",
+              "nativeQueryRef": "ci_high",
+              "active": true,
+              "displayName": "95 % high"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "attrition_drivers"
+                    }
+                  },
+                  "Property": "p_value"
+                }
+              },
+              "queryRef": "attrition_drivers.p_value",
+              "nativeQueryRef": "p_value",
+              "active": true,
+              "displayName": "p"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What goes with resigning (logistic regression)'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Odds ratio > 1: more likely to resign. Only age over 55 is clearly different from 1'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

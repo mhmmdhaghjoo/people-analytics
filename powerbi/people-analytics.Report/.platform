@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "people-analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7b9a5106-fd22-448d-beb0-1dbc6eb490d6"
+  }
+}

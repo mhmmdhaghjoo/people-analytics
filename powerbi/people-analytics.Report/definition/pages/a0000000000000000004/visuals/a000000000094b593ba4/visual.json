@@ -1,0 +1,162 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a000000000094b593ba4",
+  "position": {
+    "x": 32,
+    "y": 710,
+    "z": 900,
+    "width": 1100,
+    "height": 346,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_by_level"
+                    }
+                  },
+                  "Property": "job_level"
+                }
+              },
+              "queryRef": "pay_gap_by_level.job_level",
+              "nativeQueryRef": "job_level",
+              "active": true,
+              "displayName": "Level"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_by_level"
+                    }
+                  },
+                  "Property": "women"
+                }
+              },
+              "queryRef": "pay_gap_by_level.women",
+              "nativeQueryRef": "women",
+              "active": true,
+              "displayName": "Women"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_by_level"
+                    }
+                  },
+                  "Property": "men"
+                }
+              },
+              "queryRef": "pay_gap_by_level.men",
+              "nativeQueryRef": "men",
+              "active": true,
+              "displayName": "Men"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_by_level"
+                    }
+                  },
+                  "Property": "median_pay_women"
+                }
+              },
+              "queryRef": "pay_gap_by_level.median_pay_women",
+              "nativeQueryRef": "median_pay_women",
+              "active": true,
+              "displayName": "Median pay, women"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_by_level"
+                    }
+                  },
+                  "Property": "median_pay_men"
+                }
+              },
+              "queryRef": "pay_gap_by_level.median_pay_men",
+              "nativeQueryRef": "median_pay_men",
+              "active": true,
+              "displayName": "Median pay, men"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_by_level"
+                    }
+                  },
+                  "Property": "median_gap_pct"
+                }
+              },
+              "queryRef": "pay_gap_by_level.median_gap_pct",
+              "nativeQueryRef": "median_gap_pct",
+              "active": true,
+              "displayName": "Gap in median"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pay by job level'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Median monthly pay per FTE'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

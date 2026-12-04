@@ -1,0 +1,9 @@
+Department,Division,CostCentre
+Production,Operations,CC-110
+Logistics,Operations,CC-120
+Quality,Operations,CC-130
+Engineering,Technology,CC-210
+IT,Technology,CC-220
+Sales,Commercial,CC-310
+Finance & Controlling,Corporate,CC-410
+HR & Administration,Corporate,CC-420

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a00000000010f8288305",
+  "position": {
+    "x": 1148,
+    "y": 710,
+    "z": 1000,
+    "width": 740,
+    "height": 346,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_models"
+                    }
+                  },
+                  "Property": "step"
+                }
+              },
+              "queryRef": "pay_gap_models.step",
+              "nativeQueryRef": "step",
+              "active": true,
+              "displayName": "Model"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_models"
+                    }
+                  },
+                  "Property": "gap_pct"
+                }
+              },
+              "queryRef": "pay_gap_models.gap_pct",
+              "nativeQueryRef": "gap_pct",
+              "active": true,
+              "displayName": "Gap"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_models"
+                    }
+                  },
+                  "Property": "ci_low"
+                }
+              },
+              "queryRef": "pay_gap_models.ci_low",
+              "nativeQueryRef": "ci_low",
+              "active": true,
+              "displayName": "95 % low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pay_gap_models"
+                    }
+                  },
+                  "Property": "ci_high"
+                }
+              },
+              "queryRef": "pay_gap_models.ci_high",
+              "nativeQueryRef": "ci_high",
+              "active": true,
+              "displayName": "95 % high"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pay-gap models'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Written by analysis/pay_gap.py to mart.pay_gap_models'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

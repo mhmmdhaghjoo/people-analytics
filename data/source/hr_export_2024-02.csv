@@ -1,0 +1,778 @@
+EmployeeID,Gender,BirthYear,HireDate,Department,Site,JobLevel,ContractType,FTE,MonthlySalary
+10001,M,1964,2007-03-09,Production,Plant,L1,Full-time,1.0,2825.0
+10003,M,1981,2015-04-11,Production,Plant,L3,Full-time,1.0,4611.0
+10004,M,1994,2021-04-13,Production,Plant,L2,Full-time,1.0,3373.0
+10005,M,1993,2014-09-03,Production,Plant,L3,Full-time,1.0,4544.0
+10006,F,1962,2022-11-04,Production,Plant,L2,Full-time,1.0,3383.0
+10007,M,1969,2016-06-04,Production,Plant,L2,Full-time,1.0,3721.0
+10008,M,1962,2019-08-28,Production,Plant,L1,Full-time,1.0,2999.0
+10009,M,1983,2014-10-23,Production,Plant,L1,Full-time,1.0,2964.0
+10010,M,1963,2022-09-10,Production,Plant,L1,Full-time,1.0,2588.0
+10011,M,1964,2016-12-11,Production,Plant,L2,Full-time,1.0,3353.0
+10012,M,1980,2023-01-08,Production,Plant,L1,Full-time,1.0,2789.0
+10013,F,1961,2015-09-07,Production,Plant,L1,Full-time,1.0,2964.0
+10014,M,1969,2018-05-09,Production,Plant,L2,Part-time,0.5,1668.0
+10015,M,1963,2017-02-13,Production,Plant,L2,Full-time,1.0,3463.0
+10016,M,1962,2006-06-12,Production,Plant,L3,Full-time,1.0,4991.0
+10017,F,1969,2014-08-11,Production,Plant,L2,Full-time,1.0,3292.0
+10018,F,1998,2020-02-09,Production,Plant,L1,Full-time,1.0,2852.0
+10019,M,1975,2015-09-12,Production,Plant,L3,Full-time,1.0,4928.0
+10020,M,1968,2016-09-11,Production,Plant,L1,Full-time,1.0,3123.0
+10021,F,1977,2009-07-16,Production,Plant,L1,Full-time,1.0,2475.0
+10022,M,1971,2003-12-05,Production,Plant,L3,Full-time,1.0,4644.0
+10023,M,1960,2017-12-11,Production,Plant,L3,Full-time,1.0,4560.0
+10024,M,1996,2019-01-12,Production,Plant,L3,Full-time,1.0,4597.0
+10025,M,1966,2019-06-28,Production,Plant,L3,Full-time,1.0,4275.0
+10026,M,1982,2005-04-29,Production,Plant,L3,Full-time,1.0,4412.0
+10027,M,1968,2020-08-03,Production ,Plant,L1,Full-time,1.0,2839.0
+10028,M,1968,2012-09-13,Production,Plant,L2,Full-time,1.0,3398.0
+10029,M,1964,2023-02-11,Production,Plant,L2,Full-time,1.0,3806.0
+10030,M,1968,2022-03-23,Production,Plant,L3,Full-time,1.0,4526.0
+10031,M,1998,2022-11-01,Production,Plant,L2,Full-time,1.0,3473.0
+10033,M,1965,2019-07-11,Production,Plant,L3,Full-time,1.0,4323.0
+10034,M,1982,2002-04-11,Production,Plant,L3,Full-time,1.0,4494.0
+10035,M,1989,2015-10-15,Production,Plant,L1,Full-time,1.0,2934.0
+10036,M,1965,2015-04-23,Production,Plant,L2,Full-time,1.0,3678.0
+10037,M,1963,2010-03-17,Production,Plant,L2,Full-time,1.0,3610.0
+10038,M,2002,2022-09-28,Production,Plant,L2,Full-time,1.0,3595.0
+10039,M,1991,2016-05-03,Production,Plant,L3,Full-time,1.0,3970.0
+10040,M,1963,2023-11-30,Production,Plant,L2,Full-time,1.0,3664.0
+10041,M,1966,2017-01-15,Production,Plant,L5,Full-time,1.0,8331.0
+10042,M,1971,2021-10-06,Production,Plant,L4,Part-time,0.5,3073.5
+10043,F,1964,2021-07-08,Production,Plant,L3,Full-time,1.0,4711.0
+10044,M,1977,2020-12-13,Production,Plant,L3,Full-time,1.0,4272.0
+10045,F,1967,2015-09-21,Production,Plant,L1,Full-time,1.0,2512.0
+10046,M,1971,2014-04-09,Production,Plant,L2,Full-time,1.0,3479.0
+10047,F,1960,2020-04-28,Production,Plant,L1,Full-time,1.0,3174.0
+10048,M,1962,2021-06-13,Production,Plant,L1,Full-time,1.0,2522.0
+10049,M,1976,2022-03-10,Production,Plant,L3,Full-time,1.0,4680.0
+10050,M,1993,2019-01-27,Production,Plant,L2,Full-time,1.0,3676.0
+10051,M,1965,1995-01-04,Production,Plant,L1,Full-time,1.0,2943.0
+10052,M,1965,2021-05-22,Production,Plant,L3,Full-time,1.0,4754.0
+10053,M,1966,2009-07-13,Production,Plant,L2,Full-time,1.0,3489.0
+10054,F,1962,2022-06-04,Production,Plant,L5,Full-time,1.0,8434.0
+10055,M,1961,2019-06-14,Production,Plant,L2,Full-time,1.0,3456.0
+10056,M,1981,2017-05-09,Production ,Plant,L1,Full-time,1.0,2923.0
+10057,M,1963,2019-11-09,Production,Plant,L2,Full-time,1.0,3615.0
+10058,M,1966,1998-09-18,Production,Plant,L2,Full-time,1.0,3537.0
+10060,M,1992,2018-05-10,Production,Plant,L2,Full-time,1.0,3306.0
+10061,M,1995,2023-03-21,Production,Plant,L2,Full-time,1.0,3291.0
+10062,F,1973,2017-10-12,Production,Plant,L3,Full-time,1.0,4486.0
+10063,M,1964,2019-07-26,Production,Plant,L4,Part-time,0.5,3022.5
+10064,M,1962,2019-09-29,Production,Plant,L3,Part-time,0.8,3924.0
+10065,F,1991,2016-09-02,Production,Plant,L3,Part-time,0.75,2836.5
+10066,M,1985,2019-05-10,Production,Plant,L4,Full-time,1.0,6040.0
+10067,M,1961,2017-06-20,Production,Plant,L3,Full-time,1.0,4406.0
+10068,F,1964,2021-07-02,Production,Plant,L2,Full-time,1.0,3128.0
+10069,M,1993,2015-11-15,Production,Plant,L3,Full-time,1.0,3818.0
+10070,M,1981,2018-11-15,Production,Plant,L4,Full-time,1.0,5992.0
+10071,M,1993,2014-10-28,Production,Plant,L3,Full-time,1.0,4726.0
+10072,M,1961,1999-05-03,Production,Plant,L4,Part-time,0.5,2520.5
+10073,F,1964,2016-08-06,Production,Plant,L1,Part-time,0.75,2187.75
+10074,F,1963,2023-03-26,Production,Plant,L2,Full-time,1.0,3408.0
+10075,M,1983,2022-12-10,Production,Plant,L1,Full-time,1.0,2683.0
+10076,F,1989,2023-01-01,Production,Plant,L1,Part-time,0.5,1221.0
+10077,F,1986,2006-05-21,Production,Plant,L2,Part-time,0.8,2635.2
+10078,M,1965,2009-07-04,Production,Plant,L3,Full-time,1.0,4685.0
+10079,F,1970,2021-08-10,Production,Plant,L1,Full-time,1.0,3107.0
+10080,F,1961,2003-02-18,Production,Plant,L2,Full-time,1.0,3209.0
+10081,M,1963,2010-05-12,Production,Plant,L2,Full-time,1.0,3393.0
+10082,M,1962,2018-08-19,Production,Plant,L4,Full-time,1.0,5475.0
+10083,M,1962,2021-12-19,Production ,Plant,L2,Part-time,0.75,2571.75
+10084,M,2001,2023-02-13,Production,Plant,L1,Full-time,1.0,3128.0
+10085,M,1978,2020-06-03,Production,Plant,L2,Full-time,1.0,2982.0
+10086,M,1998,2022-12-15,Production,Plant,L1,Full-time,1.0,3198.0
+10087,M,2000,2022-09-10,Production,Plant,L1,Full-time,1.0,2758.0
+10088,M,1961,2011-12-05,Production,Plant,L1,Full-time,1.0,2545.0
+10089,M,1961,2022-04-18,Production,Plant,L1,Full-time,1.0,2779.0
+10090,M,2000,2021-08-24,Production,Plant,L1,Full-time,1.0,2862.0
+10091,F,1960,2018-06-16,Production,Plant,L2,Full-time,1.0,3307.0
+10092,M,1980,2018-08-06,Production,Plant,L3,Full-time,1.0,4617.0
+10093,F,1998,2021-01-13,Production,Plant,L1,Full-time,1.0,2695.0
+10094,M,1960,2021-09-28,Production,Plant,L1,Full-time,1.0,3116.0
+10095,M,1961,2006-03-02,Production,Plant,L2,Full-time,1.0,3502.0
+10096,F,1984,2013-12-25,Production,Plant,L1,Part-time,0.8,2375.2
+10097,M,1969,2019-12-01,Production,Plant,L1,Full-time,1.0,2250.0
+10098,F,1968,2017-02-16,Production,Plant,L3,Full-time,1.0,4530.0
+10099,F,1988,2016-04-28,Production,Plant,L1,Full-time,1.0,2828.0
+10100,M,2001,2020-12-02,Production,Plant,L2,Full-time,1.0,3250.0
+10101,M,1974,2017-12-12,Production,Plant,L1,Full-time,1.0,2828.0
+10102,M,1968,2020-04-18,Production,Plant,L2,Full-time,1.0,3580.0
+10103,M,1972,2022-05-30,Production,Plant,L1,Full-time,1.0,3011.0
+10104,M,2002,2022-04-09,Production,Plant,L2,Full-time,1.0,3480.0
+10105,M,1965,2012-09-18,Production,Plant,L4,Full-time,1.0,5854.0
+10106,F,1991,2016-02-09,Production,Plant,L3,Full-time,1.0,4274.0
+10107,M,1982,2018-07-25,Production,Plant,L2,Full-time,1.0,3668.0
+10108,M,1986,2012-01-27,Production,Plant,L2,Full-time,1.0,3640.0
+10109,M,1960,2022-04-06,Production,Plant,L1,Full-time,1.0,2959.0
+10110,M,1983,2016-08-15,Production,Plant,L1,Full-time,1.0,3365.0
+10111,M,1973,2023-03-10,Production,Plant,L4,Full-time,1.0,5314.0
+10113,M,1981,2021-04-07,Production,Plant,L3,Full-time,1.0,4145.0
+10114,M,1996,2017-03-14,Production,Plant,L3,Full-time,1.0,4819.0
+10115,F,1960,2022-11-02,Production,Plant,L3,Full-time,1.0,4892.0
+10116,M,1966,1989-01-09,Production,Plant,L1,Full-time,1.0,2891.0
+10117,M,1967,2013-11-05,Production,Plant,L1,Full-time,1.0,2962.0
+10118,M,1978,2021-06-13,Production,Plant,L3,Full-time,1.0,4512.0
+10119,M,1965,2021-10-21,Production,Plant,L3,Full-time,1.0,5177.0
+10120,M,1989,2020-11-14,Production,Plant,L3,Full-time,1.0,4552.0
+10121,M,1993,2021-12-24,Production,Plant,L1,Full-time,1.0,2943.0
+10122,M,1965,2017-07-01,Production,Plant,L1,Full-time,1.0,2720.0
+10123,F,1969,2022-10-07,Production,Plant,L3,Full-time,1.0,4188.0
+10124,M,1997,2022-02-03,Production,Plant,L1,Full-time,1.0,2491.0
+10125,M,1995,2016-07-06,Production,Plant,L1,Full-time,1.0,2780.0
+10126,M,1966,2018-10-02,Production,Plant,L4,Full-time,1.0,5971.0
+10127,M,1971,2021-08-09,Production,Plant,L2,Full-time,1.0,3566.0
+10128,M,1983,2020-02-12,Production,Plant,L2,Full-time,1.0,3418.0
+10129,M,1967,2021-09-26,Production,Plant,L1,Full-time,1.0,2860.0
+10130,F,1969,2023-04-24,Production,Plant,L1,Full-time,1.0,2717.0
+10131,M,1979,2013-03-31,Production,Plant,L2,Part-time,0.6,2163.0
+10132,M,1971,2015-05-05,Production,Plant,L3,Full-time,1.0,4741.0
+10133,M,1961,2016-04-13,Production,Plant,L1,Full-time,1.0,2837.0
+10134,M,1969,2020-03-08,Production,Plant,L3,Full-time,1.0,4665.0
+10135,F,1991,2015-10-24,Production,Plant,L1,Full-time,1.0,2861.0
+10136,M,1965,2021-08-10,Production,Plant,L1,Full-time,1.0,2951.0
+10137,M,1962,2020-07-09,Production,Plant,L1,Full-time,1.0,2702.0
+10138,F,1995,2021-05-29,Production ,Plant,L3,Part-time,0.6,2957.4
+10139,M,1981,2014-07-16,Production,Plant,L1,Full-time,1.0,2814.0
+10140,M,1993,2022-09-22,Production,Plant,L4,Full-time,1.0,5292.0
+10141,M,1968,2012-05-10,Production,Plant,L4,Full-time,1.0,5003.0
+10142,M,1961,2022-01-06,Production,Plant,L4,Part-time,0.6,3119.4
+10143,M,1999,2021-04-11,Production,Plant,L1,Full-time,1.0,2780.0
+10144,M,1964,2022-01-15,Production,Plant,L2,Full-time,1.0,3821.0
+10145,M,1996,2017-12-11,Production,Plant,L2,Full-time,1.0,3851.0
+10146,M,1984,2018-02-27,Production,Plant,L4,Full-time,1.0,5281.0
+10147,M,1960,2019-11-28,Production,Plant,L1,Full-time,1.0,3129.0
+10148,M,1974,2009-09-18,Production,Plant,L1,Full-time,1.0,2812.0
+10149,M,1964,2015-05-25,Production,Plant,L4,Full-time,1.0,6203.0
+10150,M,1966,2007-05-05,Production,Plant,L1,Full-time,1.0,2847.0
+10151,M,1966,2013-04-29,Production,Plant,L3,Full-time,1.0,4164.0
+10152,M,1965,2021-12-28,Production,Plant,L2,Full-time,1.0,3317.0
+10153,M,1979,2013-08-05,Production,Plant,L2,Full-time,1.0,3658.0
+10154,F,1961,2018-02-05,Production,Plant,L1,Part-time,0.6,1714.8
+10155,M,1969,2020-01-08,Production,Plant,L3,Full-time,1.0,4804.0
+10156,M,1983,2002-05-18,Production,Plant,L2,Full-time,1.0,3348.0
+10157,M,1977,2005-03-16,Production,Plant,L1,Full-time,1.0,2839.0
+10158,M,1962,2023-03-26,Production,Plant,L4,Full-time,1.0,5635.0
+10159,F,1994,2021-05-24,Production,Plant,L2,Part-time,0.8,2590.4
+10160,M,1964,2000-09-18,Production,Plant,L2,Full-time,1.0,3558.0
+10161,M,1965,2023-09-21,Production,Plant,L1,Full-time,1.0,2475.0
+10163,M,1970,2011-07-21,Production,Plant,L1,Full-time,1.0,2914.0
+10164,M,1964,2017-09-13,Production,Plant,L4,Full-time,1.0,5232.0
+10165,M,1998,2023-06-15,Production,Plant,L3,Full-time,1.0,4943.0
+10166,M,1981,2009-02-25,Production,Plant,L2,Full-time,1.0,3176.0
+10167,M,1998,2021-08-03,Production,Plant,L1,Full-time,1.0,2889.0
+10168,M,1993,2013-01-06,Production,Plant,L2,Full-time,1.0,3502.0
+10169,M,1963,1989-01-09,Production,Plant,L2,Full-time,1.0,3404.0
+10170,M,1996,2020-07-03,Production,Plant,L3,Full-time,1.0,4450.0
+10171,F,1988,2010-04-25,Production,Plant,L2,Full-time,1.0,3347.0
+10172,M,1977,2023-10-13,Production,Plant,L3,Full-time,1.0,4368.0
+10173,M,1967,1995-10-04,Production,Plant,L4,Full-time,1.0,5039.0
+10174,M,1993,2012-04-04,Production,Plant,L3,Full-time,1.0,4481.0
+10175,F,1965,2018-12-28,Production,Plant,L1,Part-time,0.5,1574.0
+10176,M,1990,2018-07-25,Production,Plant,L2,Full-time,1.0,3245.0
+10177,M,1982,2018-12-23,Production,Plant,L1,Full-time,1.0,2653.0
+10178,M,1995,2021-12-03,Production,Plant,L2,Full-time,1.0,3431.0
+10179,M,1989,2018-12-26,Production,Plant,L2,Full-time,1.0,3418.0
+10180,M,1986,2022-04-07,Production,Plant,L3,Full-time,1.0,4390.0
+10181,M,1991,2017-04-17,Production,Plant,L2,Full-time,1.0,3724.0
+10182,M,1964,1989-01-09,Production,Plant,L2,Full-time,1.0,3199.0
+10183,M,1980,2019-07-07,Production,Plant,L4,Full-time,1.0,6011.0
+10184,M,1962,2008-08-12,Production,Plant,L3,Full-time,1.0,3978.0
+10185,M,1982,2008-12-17,Production,Plant,L2,Full-time,1.0,3812.0
+10186,M,1973,2020-01-06,Production,Plant,L4,Full-time,1.0,5463.0
+10187,M,1992,2019-10-09,Production,Plant,L1,Full-time,1.0,2882.0
+10188,M,1960,2021-03-15,Production,Plant,L1,Full-time,1.0,2920.0
+10189,M,1979,2014-12-16,Production,Plant,L2,Full-time,1.0,3853.0
+10190,M,1965,2023-11-08,Production,Plant,L1,Full-time,1.0,2774.0
+10191,M,1963,2015-05-29,Production,Plant,L1,Full-time,1.0,2801.0
+10192,M,1961,2018-10-22,Production,Plant,L2,Full-time,1.0,3385.0
+10193,M,1971,2018-02-28,Production,Plant,L3,Full-time,1.0,4675.0
+10194,M,1961,1990-05-07,Production,Plant,L4,Full-time,1.0,6050.0
+10195,M,1960,1990-11-26,Production,Plant,L3,Full-time,1.0,3992.0
+10196,M,1962,2018-04-24,Production,Plant,L1,Full-time,1.0,2731.0
+10197,M,1964,2021-04-03,Production,Plant,L2,Full-time,1.0,3290.0
+10198,F,1984,2016-09-13,Production,Plant,L3,Full-time,1.0,4248.0
+10199,M,2000,2022-10-01,Production,Plant,L3,Full-time,1.0,4439.0
+10200,F,1978,2023-11-25,Production,Plant,L2,Part-time,0.6,2301.0
+10201,M,1968,2022-01-25,Production,Plant,L2,Full-time,1.0,3498.0
+10202,M,1970,2017-03-06,Production,Plant,L3,Part-time,0.8,3628.8
+10203,M,1965,2013-06-28,Production,Plant,L1,Full-time,1.0,2637.0
+10204,M,1964,2008-09-14,Production,Plant,L4,Full-time,1.0,5912.0
+10205,M,1986,2014-12-17,Production,Plant,L1,Full-time,1.0,2626.0
+10206,M,1960,2020-11-08,Production,Plant,L2,Full-time,1.0,3709.0
+10207,M,1978,1994-12-31,Production,Plant,L3,Full-time,1.0,4243.0
+10208,M,1969,2020-06-27,Production,Plant,L1,Full-time,1.0,2981.0
+10209,M,1993,2020-10-23,Production,Plant,L1,Full-time,1.0,2827.0
+10210,M,1996,2023-08-24,Production,Plant,L1,Full-time,1.0,2890.0
+10211,M,1984,2019-06-08,Production,Plant,L1,Full-time,1.0,3057.0
+10212,M,1970,2014-10-27,Production,Plant,L3,Full-time,1.0,4538.0
+10213,M,1970,2007-12-17,Production,Plant,L1,Part-time,0.75,2124.0
+10214,M,1968,1999-07-10,Production,Plant,L1,Full-time,1.0,2965.0
+10215,M,1985,2021-10-10,Production,Plant,L2,Full-time,1.0,3593.0
+10216,M,1969,2018-09-07,Production,Plant,L2,Full-time,1.0,3477.0
+10217,M,1961,2008-06-27,Production,Plant,L1,Full-time,1.0,2760.0
+10218,M,1963,2022-12-28,Production,Plant,L1,Full-time,1.0,2984.0
+10219,F,1968,2023-01-18,Production,Plant,L5,Full-time,1.0,8105.0
+10220,M,1964,2015-07-30,Production,Plant,L2,Full-time,1.0,3293.0
+10221,M,1960,2023-03-10,Production,Plant,L3,Full-time,1.0,4041.0
+10222,M,1963,2020-12-31,Production,Plant,L1,Full-time,1.0,2910.0
+10223,M,1972,2009-07-19,Production,Plant,L2,Full-time,1.0,3489.0
+10224,M,1995,2023-04-05,Production,Plant,L2,Full-time,1.0,3555.0
+10225,M,1984,2004-11-16,Production,Plant,L2,Full-time,1.0,3318.0
+10226,M,1994,2022-07-08,Production,Plant,L1,Full-time,1.0,2720.0
+10227,M,1965,2012-06-18,Production,Plant,L3,Full-time,1.0,4645.0
+10228,M,1988,2023-03-27,Production,Plant,L3,Full-time,1.0,4792.0
+10229,M,1963,2021-02-07,Production,Plant,L1,Full-time,1.0,2963.0
+10230,M,1962,1996-12-26,Production,Plant,L1,Full-time,1.0,2902.0
+10231,M,1989,2021-05-18,Production,Plant,L3,Full-time,1.0,4610.0
+10232,F,1985,2022-03-29,Production,Plant,L3,Full-time,1.0,4668.0
+10233,F,1977,2023-03-08,Production,Plant,L1,Full-time,1.0,2739.0
+10234,M,1965,2016-06-20,Production,Plant,L2,Full-time,1.0,3630.0
+10235,M,1963,2018-08-12,Production,Plant,L1,Full-time,1.0,2496.0
+10236,M,1988,2008-07-02,Production,Plant,L1,Full-time,1.0,3358.0
+10237,M,1965,2022-06-25,Production,Plant,L1,Full-time,1.0,2850.0
+10238,M,1961,2016-08-05,Production,Plant,L4,Full-time,1.0,5909.0
+10239,M,1964,2010-05-03,Production,Plant,L2,Full-time,1.0,3791.0
+10240,M,1964,2016-06-26,Production,Plant,L1,Full-time,1.0,2967.0
+10241,M,1978,2003-02-05,Production,Plant,L2,Full-time,1.0,3209.0
+10242,F,1994,2016-11-08,Production,Plant,L2,Full-time,1.0,3389.0
+10243,M,1961,2016-12-15,Production,Plant,L2,Full-time,1.0,3675.0
+10244,M,1999,2021-02-03,Production,Plant,L2,Full-time,1.0,3245.0
+10245,M,1961,2018-05-14,Production,Plant,L3,Full-time,1.0,4394.0
+10246,M,1968,2009-04-27,Production,Plant,L2,Full-time,1.0,3500.0
+10247,M,1988,2017-05-30,Production,Plant,L3,Full-time,1.0,4249.0
+10248,M,1978,2011-10-27,Production,Plant,L3,Full-time,1.0,4658.0
+10249,M,1981,2016-05-20,Production,Plant,L1,Full-time,1.0,2853.0
+10250,M,1961,2020-08-28,Production,Plant,L2,Full-time,1.0,3622.0
+10251,M,1969,2011-12-08,Production,Plant,L1,Full-time,1.0,2918.0
+10252,M,1976,2021-04-23,Production,Plant,L1,Full-time,1.0,3021.0
+10253,M,1981,2018-10-08,Production,Plant,L4,Full-time,1.0,6050.0
+10254,M,1997,2023-09-29,Production,Plant,L2,Full-time,1.0,3424.0
+10255,M,1971,2004-08-29,Production,Plant,L2,Full-time,1.0,3932.0
+10256,F,1998,2023-08-08,Production,Plant,L1,Full-time,1.0,3006.0
+10257,M,1992,2020-06-24,Production ,Plant,L1,Full-time,1.0,2600.0
+10258,M,1968,2012-08-22,Production,Plant,L3,Full-time,1.0,5059.0
+10259,M,1998,2017-10-18,Production,Plant,L2,Full-time,1.0,3105.0
+10260,M,1987,2012-02-08,Production,Plant,L1,Full-time,1.0,2915.0
+10261,F,1966,2020-03-27,Production,Plant,L3,Full-time,1.0,4205.0
+10263,M,1973,2000-10-10,Production,Plant,L2,Full-time,1.0,3816.0
+10264,M,1967,2022-09-02,Production,Plant,L2,Full-time,1.0,3340.0
+10265,M,1993,2018-10-14,Production,Plant,L2,Full-time,1.0,3550.0
+10266,M,1974,2021-10-05,Production,Plant,L1,Full-time,1.0,3114.0
+10267,M,1969,2021-07-20,Production,Plant,L4,Full-time,1.0,6098.0
+10268,M,1963,2007-05-11,Production,Plant,L3,Full-time,1.0,4904.0
+10269,M,1998,2018-07-28,Production,Plant,L1,Full-time,1.0,2737.0
+10270,M,1961,2023-11-23,Production ,Plant,L2,Full-time,1.0,3247.0
+10271,M,1962,2008-06-20,Production,Plant,L2,Full-time,1.0,3501.0
+10272,M,1966,2023-05-04,Production,Plant,L3,Full-time,1.0,4110.0
+10273,M,1976,2023-02-14,Production,Plant,L1,Full-time,1.0,3122.0
+10274,M,1985,2013-12-18,Production,Plant,L1,Full-time,1.0,3085.0
+10275,F,1998,2018-05-08,Production,Plant,L3,Full-time,1.0,4119.0
+10276,F,1988,2023-05-10,Production ,Plant,L2,Part-time,0.6,2110.8
+10277,M,1964,2018-06-29,Production,Plant,L3,Full-time,1.0,4387.0
+10278,M,1997,2019-12-07,Production,Plant,L2,Full-time,1.0,3173.0
+10279,F,1993,2022-06-03,Production,Plant,L2,Part-time,0.6,2103.0
+10280,M,1961,2003-10-03,Production,Plant,L4,Full-time,1.0,6168.0
+10281,M,1963,2010-12-29,Production,Plant,L3,Full-time,1.0,4468.0
+10282,M,1967,1999-05-04,Production,Plant,L1,Full-time,1.0,2946.0
+10283,M,1988,2011-07-04,Production,Plant,L3,Full-time,1.0,4810.0
+10284,M,1967,2014-09-29,Production,Plant,L2,Full-time,1.0,3343.0
+10285,M,1962,2001-10-11,Production,Plant,L1,Full-time,1.0,2788.0
+10286,M,1968,2023-06-12,Production,Plant,L1,Full-time,1.0,2702.0
+10287,M,1989,2018-10-14,Production,Plant,L4,Full-time,1.0,5506.0
+10288,M,1967,2012-04-13,Production,Plant,L2,Full-time,1.0,3708.0
+10289,M,1968,2017-12-31,Production,Plant,L1,Part-time,0.8,2190.4
+10290,M,1969,2013-09-30,Production,Plant,L2,Full-time,1.0,3284.0
+10292,M,1969,2022-02-07,Production,Plant,L3,Full-time,1.0,4594.0
+10293,M,1967,2009-05-17,Production,Plant,L1,Full-time,1.0,2765.0
+10294,M,1980,2020-09-10,Production,Plant,L2,Full-time,1.0,3465.0
+10295,M,1995,2020-08-22,Production,Plant,L2,Full-time,1.0,3628.0
+10296,F,1988,2022-05-06,Production,Plant,L1,Full-time,1.0,2708.0
+10297,M,1967,2020-03-21,Production,Plant,L5,Full-time,1.0,7607.0
+10298,M,2002,2022-10-25,Production,Plant,L1,Full-time,1.0,2829.0
+10299,M,1982,2021-03-18,Production,Plant,L1,Full-time,1.0,2823.0
+10300,F,1963,2014-03-23,Production,Plant,L3,Full-time,1.0,4503.0
+10301,F,1987,2018-09-26,Logistics,Plant,L2,Full-time,1.0,3396.0
+10302,M,1970,1997-07-02,Logistics,Plant,L3,Full-time,1.0,4776.0
+10303,M,1993,2014-06-09,Logistics,Plant,L1,Full-time,1.0,2827.0
+10304,M,1963,2018-06-25,Logistics ,Plant,L2,Full-time,1.0,3922.0
+10305,M,2000,2023-09-14,Logistics,Plant,L3,Full-time,1.0,4250.0
+10306,M,1988,2022-10-07,Logistics,Plant,L3,Full-time,1.0,4630.0
+10307,M,1971,2021-11-21,Logistics,Plant,L4,Full-time,1.0,5256.0
+10308,M,1968,2023-12-04,Logistics,Plant,L1,Full-time,1.0,2649.0
+10309,M,1985,2014-04-29,Logistics,Plant,L1,Full-time,1.0,2813.0
+10310,M,1989,2016-12-30,Logistics,Plant,L1,Full-time,1.0,2727.0
+10311,M,1977,2023-09-07,Logistics,Plant,L1,Full-time,1.0,2777.0
+10312,M,1974,2007-04-30,Logistics,Plant,L1,Full-time,1.0,3204.0
+10313,M,1968,2016-03-23,Logistics,Plant,L5,Full-time,1.0,8117.0
+10314,M,1996,2016-03-01,Logistics,Plant,L1,Full-time,1.0,2965.0
+10315,F,1978,2022-02-23,Logistics,Plant,L1,Full-time,1.0,2586.0
+10316,M,1990,2014-11-15,Logistics,Plant,L1,Full-time,1.0,3012.0
+10317,M,1998,2017-09-02,Logistics,Plant,L3,Full-time,1.0,4352.0
+10318,M,1983,2004-01-02,Logistics,Plant,L1,Full-time,1.0,2920.0
+10319,F,1986,2017-01-11,Logistics,Plant,L2,Full-time,1.0,3511.0
+10320,M,1996,2022-11-24,logistics,Plant,L3,Full-time,1.0,4546.0
+10321,F,1994,2023-12-03,Logistics,Plant,L2,Full-time,1.0,3771.0
+10323,M,1993,2020-09-28,Logistics,Plant,L2,Full-time,1.0,3281.0
+10324,F,1986,2018-06-23,Logistics,Plant,L4,Full-time,1.0,5344.0
+10325,M,1992,2014-06-06,Logistics,Plant,L2,Full-time,1.0,3643.0
+10326,M,1997,2023-04-20,Logistics,Plant,L2,Full-time,1.0,3132.0
+10327,F,1992,2017-01-16,Logistics,Plant,L1,Full-time,1.0,2511.0
+10328,M,2000,2022-01-13,Logistics,Plant,L4,Full-time,1.0,6022.0
+10329,M,1976,2020-03-09,Logistics,Plant,L1,Full-time,1.0,2870.0
+10330,M,1997,2022-10-19,Logistics,Plant,L2,Full-time,1.0,3537.0
+10331,M,1989,2016-01-18,Logistics,Plant,L3,Full-time,1.0,3887.0
+10332,M,1962,1997-10-18,Logistics,Plant,L3,Full-time,1.0,4253.0
+10333,M,2004,2023-08-02,Logistics,Plant,L2,Full-time,1.0,3629.0
+10334,M,1972,2023-10-09,Logistics,Plant,L2,Full-time,1.0,3162.0
+10335,M,1995,2021-03-18,Logistics,Plant,L3,Full-time,1.0,4461.0
+10336,M,1965,2019-01-14,Logistics,Plant,L1,Full-time,1.0,2708.0
+10337,M,1977,2018-06-06,Logistics,Plant,L2,Full-time,1.0,3404.0
+10338,M,1980,2023-04-20,Logistics,Plant,L2,Full-time,1.0,3600.0
+10339,M,1978,2021-03-21,Logistics ,Plant,L2,Full-time,1.0,3229.0
+10340,M,1996,2020-08-18,Logistics,Plant,L3,Full-time,1.0,4255.0
+10341,M,1974,2003-09-28,Logistics ,Plant,L3,Full-time,1.0,4498.0
+10342,M,1963,2016-06-19,Logistics,Plant,L1,Full-time,1.0,2934.0
+10343,F,1992,2012-11-26,Logistics,Plant,L2,Full-time,1.0,3530.0
+10344,M,1999,2022-08-22,Logistics,Plant,L2,Full-time,1.0,3052.0
+10345,F,1990,2022-05-27,Logistics,Plant,L1,Full-time,1.0,2677.0
+10346,M,1998,2020-12-21,Logistics,Plant,L1,Full-time,1.0,2636.0
+10347,M,1992,2012-08-16,Logistics,Plant,L4,Full-time,1.0,6102.0
+10348,F,1969,2018-06-30,Logistics ,Plant,L1,Part-time,0.5,1262.0
+10349,M,1996,2015-07-04,Logistics,Plant,L3,Full-time,1.0,4369.0
+10350,M,1991,2017-04-09,Logistics,Plant,L2,Full-time,1.0,3303.0
+10351,M,1999,2023-04-26,Logistics,Plant,L1,Full-time,1.0,2657.0
+10352,M,1985,2019-10-18,Logistics,Plant,L3,Full-time,1.0,4476.0
+10353,M,1998,2019-07-30,Logistics,Plant,L2,Full-time,1.0,3786.0
+10354,F,1970,2019-07-11,Logistics,Plant,L2,Part-time,0.75,2361.0
+10355,M,1989,2016-05-20,Logistics,Plant,L1,Full-time,1.0,2968.0
+10356,M,1994,2019-07-31,Logistics,Plant,L4,Full-time,1.0,6151.0
+10357,F,1987,2013-03-01,Logistics,Plant,L2,Full-time,1.0,3762.0
+10358,M,1980,2016-06-23,Logistics,Plant,L1,Full-time,1.0,2700.0
+10359,M,1966,2018-11-01,Logistics,Plant,L1,Full-time,1.0,2830.0
+10360,M,1973,1990-11-27,Logistics,Plant,L2,Full-time,1.0,3867.0
+10361,M,1986,2008-08-06,Logistics,Plant,L2,Full-time,1.0,3171.0
+10362,M,1967,2000-02-13,Logistics,Plant,L4,Full-time,1.0,6005.0
+10363,M,1965,2022-09-21,Logistics,Plant,L3,Full-time,1.0,4120.0
+10364,M,2002,2022-07-10,Logistics,Plant,L1,Full-time,1.0,2890.0
+10365,M,1981,2008-02-28,Logistics,Plant,L2,Full-time,1.0,3554.0
+10366,F,1964,2014-01-03,Logistics,Plant,L3,Full-time,1.0,4375.0
+10367,M,1967,2017-11-18,Logistics,Plant,L4,Full-time,1.0,5133.0
+10368,M,1999,2018-11-11,Logistics,Plant,L3,Full-time,1.0,4322.0
+10369,M,1975,2023-08-29,Logistics,Plant,L1,Full-time,1.0,2820.0
+10370,M,1985,2008-08-08,Logistics,Plant,L1,Full-time,1.0,2663.0
+10371,M,1973,2014-11-04,Logistics,Plant,L3,Full-time,1.0,4478.0
+10372,M,1978,2020-11-28,Logistics,Plant,L2,Full-time,1.0,3787.0
+10373,F,1981,2022-10-24,Logistics,Plant,L1,Full-time,1.0,2727.0
+10374,M,2002,2022-08-15,Logistics,Plant,L1,Full-time,1.0,3134.0
+10375,M,1987,2012-02-04,Logistics,Plant,L1,Full-time,1.0,2782.0
+10376,F,1986,2021-09-02,Logistics,Plant,L1,Full-time,1.0,2443.0
+10377,M,1975,2022-10-21,Logistics,Plant,L2,Full-time,1.0,3744.0
+10378,M,1985,2010-04-20,Logistics,Plant,L1,Full-time,1.0,2812.0
+10379,F,1995,2016-07-25,Logistics,Plant,L1,Full-time,1.0,2589.0
+10380,M,1986,2012-05-19,Logistics,Plant,L3,Full-time,1.0,4562.0
+10381,M,1995,2021-11-27,Logistics,Plant,L1,Full-time,1.0,2565.0
+10382,M,1985,2013-10-27,Logistics,Plant,L2,Full-time,1.0,3360.0
+10383,M,1996,2020-10-08,Logistics,Plant,L1,Full-time,1.0,2751.0
+10384,M,1990,2020-06-09,Logistics,Plant,L1,Full-time,1.0,2762.0
+10385,M,1990,2014-11-21,Logistics,Plant,L1,Full-time,1.0,2466.0
+10386,F,1968,2023-03-20,Logistics,Plant,L2,Full-time,1.0,3486.0
+10387,M,1997,2019-10-12,Logistics,Plant,L2,Full-time,1.0,3589.0
+10388,M,1966,2006-03-13,Logistics,Plant,L1,Full-time,1.0,2612.0
+10389,M,1999,2023-03-18,Logistics,Plant,L2,Full-time,1.0,3564.0
+10390,M,1994,2013-05-17,Logistics,Plant,L1,Full-time,1.0,2646.0
+10391,M,1991,2023-09-16,Logistics,Plant,L4,Full-time,1.0,5639.0
+10392,M,1969,2020-04-03,Logistics,Plant,L1,Full-time,1.0,3266.0
+10393,F,1985,2018-05-12,Logistics,Plant,L2,Full-time,1.0,3219.0
+10394,M,1999,2020-09-24,Logistics,Plant,L1,Full-time,1.0,3008.0
+10395,M,1971,1997-09-01,Logistics,Plant,L3,Full-time,1.0,4319.0
+10396,M,1971,2015-09-12,Logistics,Plant,L1,Full-time,1.0,2779.0
+10397,M,2000,2019-07-06,Logistics,Plant,L1,Part-time,0.6,1728.6
+10398,M,1972,2018-11-04,Logistics,Plant,L2,Full-time,1.0,3246.0
+10399,D,1999,2023-08-10,Logistics,Plant,L4,Part-time,0.8,4960.0
+10400,M,1984,2022-12-10,Logistics,Plant,L5,Full-time,1.0,8108.0
+10401,M,1993,2022-05-26,Logistics ,Plant,L3,Full-time,1.0,4413.0
+10403,M,1968,2019-08-16,Logistics,Plant,L2,Full-time,1.0,3397.0
+10404,M,1968,2021-01-23,Logistics,Plant,L1,Full-time,1.0,3149.0
+10405,M,1991,2018-02-27,Logistics,Plant,L1,Full-time,1.0,2559.0
+10408,M,1994,2015-08-07,Logistics,Plant,L1,Full-time,1.0,2607.0
+10409,M,1964,2021-07-25,Logistics,Plant,L3,Full-time,1.0,4036.0
+10410,F,1988,2021-05-23,Logistics,Plant,L1,Full-time,1.0,2965.0
+10411,F,1987,2023-04-27,Logistics,Plant,L2,Full-time,1.0,3126.0
+10412,M,1995,2021-08-22,Logistics,Plant,L5,Full-time,1.0,7424.0
+10413,M,1970,2022-05-29,Logistics,Plant,L1,Full-time,1.0,2615.0
+10414,M,1989,2012-03-04,Logistics,Plant,L1,Full-time,1.0,2749.0
+10415,F,1976,2014-10-29,Logistics,Plant,L1,Full-time,1.0,2736.0
+10416,M,1998,2023-11-06,Logistics,Plant,L1,Full-time,1.0,2849.0
+10417,M,1989,2009-04-19,Logistics,Plant,L2,Full-time,1.0,3378.0
+10418,M,1982,2018-12-13,Logistics,Plant,L3,Full-time,1.0,4356.0
+10419,M,1983,2018-08-16,Logistics,Plant,L1,Full-time,1.0,2663.0
+10420,M,1982,2018-04-05,Logistics,Plant,L1,Full-time,1.0,2750.0
+10421,F,1999,2019-01-17,Quality,Plant,L1,Part-time,0.8,2592.0
+10422,M,1996,2023-11-14,Quality,Plant,L1,Full-time,1.0,2936.0
+10423,F,1998,2022-03-11,Quality,Plant,L3,Part-time,0.6,2592.0
+10424,F,1965,2007-11-19,Quality,Plant,L3,Full-time,1.0,4260.0
+10425,M,1979,2017-02-07,Quality,Plant,L4,Full-time,1.0,5793.0
+10426,M,1983,2017-02-02,Quality,Plant,L4,Full-time,1.0,6652.0
+10427,M,1960,1996-09-30,Quality,Plant,L2,Full-time,1.0,3486.0
+10428,F,1993,2021-09-06,Quality,Plant,L1,Full-time,1.0,3045.0
+10429,M,1993,2013-04-22,Quality,Plant,L2,Part-time,0.75,2769.75
+10430,F,2001,2020-04-03,Quality,Plant,L1,Full-time,1.0,2922.0
+10431,M,1976,2013-04-07,Quality,Plant,L2,Full-time,1.0,3858.0
+10432,F,1997,2023-11-22,Quality,Plant,L1,Part-time,0.75,2096.25
+10433,F,1969,2014-04-15,Quality,Plant,L2,Full-time,1.0,3447.0
+10434,M,1997,2021-01-18,Quality,Plant,L4,Full-time,1.0,5964.0
+10435,M,1996,2022-10-11,Quality,Plant,L3,Full-time,1.0,4484.0
+10436,M,2003,2023-11-28,Quality,Plant,L1,Full-time,1.0,3102.0
+10437,F,1995,2022-12-21,Quality,Plant,L1,Full-time,1.0,2945.0
+10439,F,1994,2018-04-14,Quality,Plant,L2,Part-time,0.5,1923.0
+10440,M,1995,2018-06-28,Quality,Plant,L2,Full-time,1.0,3565.0
+10441,F,1976,2008-06-23,Quality,Plant,L3,Full-time,1.0,4685.0
+10442,M,1981,2020-12-23,Quality,Plant,L1,Part-time,0.8,2609.6
+10443,F,1974,2020-09-04,Quality,Plant,L3,Part-time,0.5,2119.0
+10444,M,1988,2017-04-29,Quality,Plant,L3,Full-time,1.0,4842.0
+10445,M,1980,2006-04-14,Quality,Plant,L3,Full-time,1.0,4556.0
+10446,F,1991,2020-12-01,Quality,Plant,L1,Full-time,1.0,2935.0
+10447,F,2000,2022-10-07,Quality,Plant,L2,Part-time,0.6,2044.8
+10448,M,1989,2015-05-16,Quality,Plant,L2,Full-time,1.0,3258.0
+10449,M,1999,2023-06-13,Quality,Plant,L4,Full-time,1.0,6303.0
+10450,M,1975,2020-08-03,Quality,Plant,L3,Full-time,1.0,4591.0
+10451,F,1997,2019-11-06,Quality ,Plant,L2,Full-time,1.0,3481.0
+10452,F,2004,2023-10-01,Quality,Plant,L3,Part-time,0.6,2800.8
+10453,F,1993,2017-12-10,Quality,Plant,L1,Full-time,1.0,2807.0
+10454,M,1962,2009-06-03,Quality,Plant,L1,Full-time,1.0,3087.0
+10455,M,1961,1996-05-30,Quality,Plant,L1,Full-time,1.0,3053.0
+10456,M,1974,2023-06-18,Quality,Plant,L2,Full-time,1.0,3957.0
+10457,F,1975,2023-04-25,Quality,Plant,L1,Part-time,0.8,2318.4
+10458,M,1981,2022-11-25,Quality,Plant,L2,Full-time,1.0,3541.0
+10459,M,1971,2000-03-04,Quality,Plant,L2,Full-time,1.0,3717.0
+10460,M,1989,2016-05-25,Quality,Plant,L1,Full-time,1.0,2893.0
+10461,F,1966,2005-06-29,Quality,Plant,L3,Part-time,0.75,3463.5
+10462,F,1991,2023-12-19,Quality,Plant,L2,Part-time,0.6,2188.8
+10463,F,1979,2023-10-04,Quality,Plant,L3,Full-time,1.0,4117.0
+10464,F,1993,2017-08-31,Quality,Plant,L1,Part-time,0.5,1472.5
+10465,F,1974,2022-10-08,Quality,Plant,L2,Full-time,1.0,3135.0
+10466,F,1994,2018-07-29,Quality,Plant,L2,Part-time,0.75,2857.5
+10467,F,1987,2015-07-22,Quality,Plant,L1,Full-time,1.0,2554.0
+10468,M,1984,2011-08-27,Quality,Plant,L2,Full-time,1.0,4093.0
+10469,F,1978,2004-05-28,Quality,Plant,L1,Full-time,1.0,2818.0
+10470,M,1994,2018-08-14,Quality,Plant,L1,Full-time,1.0,2806.0
+10471,F,1998,2019-08-12,Quality,Plant,L2,Full-time,1.0,3615.0
+10472,M,1966,2016-07-23,Quality,Plant,L2,Full-time,1.0,3323.0
+10473,F,1981,2022-10-02,Quality,Plant,L1,Part-time,0.75,2253.75
+10474,M,1984,2022-05-03,Quality,Plant,L1,Full-time,1.0,3031.0
+10475,M,1983,2021-02-12,Quality,Plant,L3,Full-time,1.0,5238.0
+10476,M,1995,2023-09-08,Engineering,Headquarters,L2,Full-time,1.0,3950.0
+10477,D,1987,2022-02-12,Engineering,Headquarters,L3,Full-time,1.0,4955.0
+10478,M,2002,2023-08-30,Engineering ,Headquarters,L2,Full-time,1.0,4009.0
+10479,M,1990,2016-06-11,Engineering,Headquarters,L2,Full-time,1.0,4535.0
+10480,F,1993,2021-10-04,Engineering,Headquarters,L1,Full-time,1.0,3194.0
+10481,M,1993,2012-03-10,Engineering,Headquarters,L4,Full-time,1.0,6276.0
+10482,M,1971,2016-10-24,Engineering,Headquarters,L3,Full-time,1.0,4736.0
+10483,M,1978,2005-05-27,Engineering,Headquarters,L3,Full-time,1.0,4634.0
+10484,M,1997,2019-08-18,Engineering,Headquarters,L2,Full-time,1.0,3897.0
+10485,M,1966,2015-12-12,Engineering,Headquarters,L5,Full-time,1.0,7954.0
+10486,F,1972,2017-12-23,Engineering,Headquarters,L2,Full-time,1.0,3603.0
+10487,M,1979,2016-01-29,Engineering,Headquarters,L2,Full-time,1.0,3957.0
+10488,M,1974,2023-07-22,Engineering,Headquarters,L2,Full-time,1.0,3729.0
+10489,M,1988,2022-12-04,Engineering,Headquarters,L4,Full-time,1.0,6917.0
+10490,M,2000,2020-06-06,Engineering,Headquarters,L2,Full-time,1.0,3660.0
+10491,M,1982,2019-06-02,Engineering,Headquarters,L2,Full-time,1.0,3987.0
+10493,M,1986,2013-03-22,Engineering,Headquarters,L3,Full-time,1.0,4922.0
+10494,M,1964,2021-04-02,Engineering,Headquarters,L5,Full-time,1.0,8637.0
+10495,F,1984,2023-09-08,Engineering,Headquarters,L3,Part-time,0.6,2893.2
+10496,M,1978,2022-05-08,Engineering,Headquarters,L2,Full-time,1.0,3932.0
+10497,M,1988,2014-05-04,Engineering,Plant,L2,Full-time,1.0,3801.0
+10498,M,1977,2021-01-18,Engineering,Headquarters,L3,Part-time,0.6,3029.4
+10499,M,2000,2020-10-15,Engineering,Headquarters,L1,Full-time,1.0,2871.0
+10500,M,1971,2022-12-12,Engineering,Plant,L3,Full-time,1.0,4846.0
+10501,M,1993,2022-03-01,Engineering,Headquarters,L4,Full-time,1.0,6227.0
+10502,M,1989,2021-01-15,Engineering,Headquarters,L3,Part-time,0.6,2860.2
+10503,F,1980,2022-11-02,Engineering,Headquarters,L3,Full-time,1.0,5190.0
+10504,M,1995,2017-01-26,Engineering,Headquarters,L1,Full-time,1.0,3318.0
+10505,M,2000,2023-05-08,Engineering,Headquarters,L2,Full-time,1.0,3983.0
+10506,M,1980,2020-10-20,Engineering,Headquarters,L3,Full-time,1.0,4850.0
+10507,M,1961,1989-01-09,Engineering,Headquarters,L5,Part-time,0.6,5673.6
+10508,M,1991,2015-04-15,Engineering,Headquarters,L3,Full-time,1.0,4924.0
+10509,M,2001,2020-08-18,Engineering,Headquarters,L2,Full-time,1.0,4165.0
+10510,F,1976,2023-12-20,Engineering,Headquarters,L2,Part-time,0.75,2853.75
+10511,F,1997,2020-07-23,Engineering,Headquarters,L2,Full-time,1.0,3789.0
+10512,M,1998,2023-02-28,Engineering,Headquarters,L1,Full-time,1.0,3195.0
+10513,F,1986,2008-03-01,Engineering,Headquarters,L2,Full-time,1.0,3938.0
+10514,M,1989,2016-06-19,Engineering,Headquarters,L2,Full-time,1.0,4002.0
+10516,M,1991,2015-10-26,Engineering,Headquarters,L2,Full-time,1.0,3757.0
+10517,M,1987,2008-11-20,Engineering,Headquarters,L2,Full-time,1.0,3975.0
+10518,F,1986,2013-08-28,Engineering,Plant,L2,Full-time,1.0,3857.0
+10519,M,2000,2020-09-05,Engineering,Headquarters,L4,Full-time,1.0,6537.0
+10520,M,1977,2011-01-02,Engineering,Headquarters,L3,Full-time,1.0,5009.0
+10521,M,1972,2020-01-10,Engineering,Headquarters,L2,Full-time,1.0,3924.0
+10522,M,1967,2009-08-17,Engineering,Headquarters,L3,Full-time,1.0,4892.0
+10523,M,1966,2017-12-14,Engineering,Headquarters,L5,Full-time,1.0,8021.0
+10524,M,1993,2019-09-05,Engineering,Headquarters,L2,Full-time,1.0,3688.0
+10525,F,1981,2021-05-27,Engineering,Headquarters,L3,Part-time,0.5,2765.5
+10526,M,1986,2020-03-04,Engineering,Headquarters,L4,Full-time,1.0,5902.0
+10527,M,1993,2023-05-27,Engineering ,Headquarters,L2,Full-time,1.0,3982.0
+10528,M,1960,2015-10-12,Engineering,Headquarters,L2,Full-time,1.0,4096.0
+10529,M,1991,2017-05-22,Engineering,Headquarters,L2,Full-time,1.0,3644.0
+10530,M,1982,2020-04-04,Engineering,Headquarters,L3,Full-time,1.0,4771.0
+10531,M,1994,2018-03-25,Engineering ,Headquarters,L3,Full-time,1.0,5084.0
+10532,M,1964,2017-09-19,Engineering,Headquarters,L1,Full-time,1.0,3306.0
+10533,M,1964,2020-12-29,Engineering,Headquarters,L4,Full-time,1.0,6395.0
+10534,M,1972,2021-03-06,Engineering ,Headquarters,L4,Full-time,1.0,7113.0
+10535,F,1993,2018-04-02,Engineering,Headquarters,L2,Full-time,1.0,3491.0
+10536,M,1980,2022-01-23,Engineering,Headquarters,L4,Full-time,1.0,7267.0
+10537,M,1967,2023-03-14,Engineering,Headquarters,L3,Full-time,1.0,5368.0
+10538,M,1982,2023-01-04,Engineering,Plant,L3,Full-time,1.0,5106.0
+10539,M,1994,2021-06-21,Engineering,Headquarters,L2,Full-time,1.0,3623.0
+10540,M,1990,2013-02-14,Engineering,Headquarters,L2,Full-time,1.0,4006.0
+10541,F,1973,2020-08-19,Engineering,Headquarters,L3,Part-time,0.8,3573.6
+10542,M,1963,2019-06-04,Engineering,Headquarters,L4,Full-time,1.0,6177.0
+10543,M,1992,2017-07-13,Engineering,Plant,L3,Full-time,1.0,5157.0
+10544,M,1963,2020-06-03,Engineering,Headquarters,L4,Full-time,1.0,6363.0
+10545,M,1987,2011-05-15,Engineering,Headquarters,L4,Full-time,1.0,6118.0
+10546,M,1991,2020-10-29,Engineering,Headquarters,L1,Full-time,1.0,3451.0
+10547,M,1983,2023-01-22,Engineering,Headquarters,L5,Full-time,1.0,8884.0
+10548,M,1993,2021-10-22,Engineering,Headquarters,L1,Full-time,1.0,3209.0
+10549,F,1988,2023-01-23,Engineering ,Headquarters,L1,Full-time,1.0,3094.0
+10550,M,1984,2019-05-02,Engineering,Headquarters,L4,Full-time,1.0,6667.0
+10551,F,1992,2011-12-26,Engineering,Headquarters,L3,Full-time,1.0,4846.0
+10552,M,1974,2008-01-25,Engineering,Headquarters,L2,Full-time,1.0,3983.0
+10553,F,1982,2021-05-23,Engineering,Headquarters,L2,Full-time,1.0,3951.0
+10554,F,1981,2021-03-22,Engineering,Headquarters,L2,Full-time,1.0,3642.0
+10555,D,1990,2017-05-27,Engineering,Headquarters,L2,Part-time,0.8,3055.2
+10556,M,1995,2022-03-20,Engineering,Headquarters,L1,Full-time,1.0,3365.0
+10557,M,1995,2020-10-10,Engineering,Headquarters,L3,Full-time,1.0,5476.0
+10558,M,1976,2017-08-10,Engineering,Headquarters,L4,Full-time,1.0,5992.0
+10559,M,1969,2022-02-13,Engineering,Headquarters,L2,Full-time,1.0,3844.0
+10560,M,1986,2014-10-19,Engineering,Headquarters,L3,Full-time,1.0,5520.0
+10561,M,1969,2018-09-10,Engineering,Headquarters,L3,Full-time,1.0,4390.0
+10562,M,1964,2020-05-12,Engineering,Headquarters,L2,Full-time,1.0,3698.0
+10563,M,1990,2016-06-13,Engineering,Headquarters,L4,Full-time,1.0,7356.0
+10564,M,1999,2020-05-21,Engineering,Headquarters,L3,Full-time,1.0,5145.0
+10565,M,1975,2022-01-09,Engineering,Plant,L3,Full-time,1.0,5183.0
+10566,F,1983,2018-04-01,Engineering,Headquarters,L4,Part-time,0.6,3895.8
+10567,M,1961,1989-01-09,Engineering,Headquarters,L3,Full-time,1.0,4910.0
+10568,M,1993,2021-07-10,Engineering,Headquarters,L2,Part-time,0.6,2545.8
+10569,M,1968,2017-08-01,Engineering,Headquarters,L3,Full-time,1.0,5044.0
+10570,M,1997,2018-09-13,Engineering,Headquarters,L2,Full-time,1.0,3810.0
+10571,M,1990,2022-09-26,Engineering,Headquarters,L5,Full-time,1.0,9319.0
+10572,F,1998,2021-03-06,Engineering,Headquarters,L2,Full-time,1.0,3857.0
+10573,M,1989,2018-10-28,Engineering,Headquarters,L3,Full-time,1.0,5101.0
+10574,M,1992,2022-06-18,Engineering,Headquarters,L3,Full-time,1.0,4425.0
+10576,M,1992,2018-09-09,Engineering,Headquarters,L2,Full-time,1.0,4030.0
+10577,M,1992,2020-08-19,Engineering,Headquarters,L1,Full-time,1.0,3678.0
+10578,F,1984,2013-05-14,Engineering,Plant,L2,Full-time,1.0,3691.0
+10579,M,1980,2016-03-19,Engineering,Headquarters,L3,Full-time,1.0,4733.0
+10580,M,1974,2022-11-29,Engineering,Headquarters,L3,Full-time,1.0,5105.0
+10581,D,1979,2020-03-21,Engineering,Headquarters,L3,Full-time,1.0,5188.0
+10582,F,1993,2020-07-05,Engineering,Headquarters,L3,Part-time,0.5,2596.0
+10583,F,1984,2004-08-16,Engineering,Plant,L1,Full-time,1.0,3020.0
+10584,F,1997,2021-01-31,Engineering,Headquarters,L2,Full-time,1.0,3833.0
+10585,M,1980,2023-06-06,Engineering,Headquarters,L4,Full-time,1.0,6581.0
+10586,F,2000,2022-08-25,IT,Headquarters,L3,Full-time,1.0,5247.0
+10587,M,1990,2022-07-30,I.T.,Headquarters,L3,Full-time,1.0,5550.0
+10588,M,2003,2022-01-05,IT ,Plant,L2,Full-time,1.0,4310.0
+10589,F,1984,2023-03-29,IT,Headquarters,L2,Part-time,0.5,1878.0
+10590,F,1973,2011-06-07,IT,Headquarters,L3,Full-time,1.0,5379.0
+10591,M,1997,2021-07-27,IT,Headquarters,L3,Part-time,0.6,2873.4
+10592,M,1964,2012-03-07,IT,Headquarters,L5,Full-time,1.0,9567.0
+10593,F,1978,2023-08-07,IT,Headquarters,L4,Part-time,0.75,4686.0
+10594,F,1980,2015-12-09,IT,Headquarters,L4,Part-time,0.75,4689.0
+10595,F,1970,1989-02-24,IT,Plant,L4,Full-time,1.0,6495.0
+10596,M,1988,2014-09-20,IT,Plant,L2,Full-time,1.0,4458.0
+10597,M,1974,2018-04-23,IT,Headquarters,L3,Full-time,1.0,5073.0
+10598,M,1993,2020-03-04,IT,Headquarters,L2,Full-time,1.0,4257.0
+10599,M,1966,2008-08-21,IT,Headquarters,L3,Full-time,1.0,5396.0
+10600,M,1996,2019-12-12,IT,Headquarters,L2,Full-time,1.0,4495.0
+10601,M,1968,2021-06-17,IT,Headquarters,L1,Full-time,1.0,3339.0
+10602,F,1973,2017-08-20,IT,Headquarters,L1,Part-time,0.6,1931.4
+10603,M,1977,2023-07-10,IT,Headquarters,L4,Full-time,1.0,6034.0
+10604,M,1992,2022-01-18,I.T.,Plant,L3,Full-time,1.0,5320.0
+10605,M,1976,2012-10-11,IT,Headquarters,L1,Full-time,1.0,3263.0
+10606,M,1970,2015-06-08,IT,Headquarters,L4,Full-time,1.0,6874.0
+10607,F,1994,2017-08-26,IT,Headquarters,L3,Full-time,1.0,5318.0
+10608,F,1970,2006-01-02,IT,Headquarters,L2,Full-time,1.0,3991.0
+10609,M,1998,2023-12-15,IT,Headquarters,L1,Full-time,1.0,3118.0
+10610,M,1968,2022-09-11,IT,Headquarters,L3,Full-time,1.0,4642.0
+10611,M,1990,2016-04-01,IT,Plant,L3,Full-time,1.0,5274.0
+10612,M,1996,2023-07-01,IT,Headquarters,L1,Full-time,1.0,3075.0
+10613,M,1975,2019-06-27,IT,Headquarters,L2,Full-time,1.0,4103.0
+10614,M,1972,2000-06-26,I.T.,Headquarters,L2,Full-time,1.0,3981.0
+10615,F,1989,2012-08-19,IT,Headquarters,L4,Full-time,1.0,6363.0
+10616,F,1982,2011-09-30,IT,Headquarters,L1,Full-time,1.0,2880.0
+10617,M,1997,2023-09-27,IT,Headquarters,L2,Full-time,1.0,3550.0
+10618,M,1966,1989-01-09,IT,Headquarters,L3,Full-time,1.0,4616.0
+10619,F,1987,2008-12-08,IT,Headquarters,L4,Full-time,1.0,6185.0
+10620,M,1998,2022-02-09,IT,Headquarters,L3,Full-time,1.0,5070.0
+10621,M,1971,1996-09-16,IT,Headquarters,L3,Full-time,1.0,5431.0
+10623,M,2002,2023-09-08,IT,Headquarters,L3,Full-time,1.0,5706.0
+10624,M,1990,2012-06-07,IT,Headquarters,L2,Full-time,1.0,3816.0
+10625,M,1996,2018-06-11,IT,Headquarters,L2,Full-time,1.0,3885.0
+10626,F,1968,2014-07-06,IT,Headquarters,L2,Part-time,0.75,3040.5
+10627,F,1974,1994-12-29,IT,Headquarters,L5,Full-time,1.0,8738.0
+10628,M,1980,2005-06-28,IT,Headquarters,L2,Full-time,1.0,4070.0
+10629,M,1999,2019-08-14,IT,Headquarters,L3,Full-time,1.0,5136.0
+10631,M,1997,2023-11-03,Sales,Headquarters,L1,Full-time,1.0,3162.0
+10632,M,1998,2022-11-14,Sales,Headquarters,L3,Full-time,1.0,3851.0
+10633,M,1995,2019-05-16,Sales,Headquarters,L1,Full-time,1.0,3396.0
+10634,F,1984,2009-10-21,Sales,Headquarters,L3,Full-time,1.0,4777.0
+10635,M,2002,2022-03-20,Sales,Headquarters,L1,Full-time,1.0,3080.0
+10636,F,1975,2020-03-03,Sales,Headquarters,L3,Part-time,0.8,4051.2
+10637,F,1977,2020-04-11,Sales,Headquarters,L1,Full-time,1.0,2775.0
+10638,M,1982,2019-05-21,Sales,Headquarters,L1,Full-time,1.0,2903.0
+10639,M,1977,2018-06-11,Sales ,Headquarters,L1,Full-time,1.0,3171.0
+10640,F,1979,2017-07-12,Sales,Headquarters,L2,Part-time,0.8,3440.8
+10641,M,1993,2019-01-21,Sales,Plant,L1,Full-time,1.0,2723.0
+10642,F,1990,2018-01-05,Sales,Headquarters,L2,Full-time,1.0,4057.0
+10643,F,1977,2018-01-22,Sales,Headquarters,L4,Full-time,1.0,6397.0
+10644,M,1985,2014-08-04,Sales,Headquarters,L2,Full-time,1.0,4087.0
+10645,F,1971,2022-08-12,Sales,Headquarters,L2,Full-time,1.0,4032.0
+10646,M,1996,2020-10-18,Sales,Headquarters,L2,Full-time,1.0,3696.0
+10647,M,1988,2008-07-16,Sales,Headquarters,L1,Full-time,1.0,3235.0
+10648,M,1998,2023-07-19,Sales,Plant,L2,Full-time,1.0,3754.0
+10649,F,1980,2004-01-16,Sales,Headquarters,L1,Full-time,1.0,3038.0
+10650,F,1973,2021-12-02,Sales,Headquarters,L2,Full-time,1.0,4041.0
+10651,F,1985,2023-06-18,Sales,Headquarters,L3,Full-time,1.0,4783.0
+10652,F,1973,2023-03-27,Sales,Plant,L2,Part-time,0.5,1856.0
+10653,F,1976,2023-05-08,Sales,Headquarters,L2,Full-time,1.0,3475.0
+10654,M,1978,2023-07-11,Sales,Headquarters,L1,Full-time,1.0,2575.0
+10655,F,1997,2017-09-12,Sales,Headquarters,L2,Full-time,1.0,3330.0
+10657,M,1980,2020-10-11,Sales,Headquarters,L2,Full-time,1.0,3911.0
+10658,D,1985,2017-02-12,Sales,Headquarters,L1,Full-time,1.0,2987.0
+10659,D,1997,2022-12-04,Sales,Headquarters,L2,Part-time,0.5,1849.5
+10660,F,1965,2018-03-23,Sales,Headquarters,L1,Full-time,1.0,2761.0
+10661,M,2000,2021-10-02,Sales,Headquarters,L2,Full-time,1.0,3950.0
+10662,F,1986,2007-07-25,Sales,Headquarters,L1,Full-time,1.0,3167.0
+10663,M,1987,2007-10-19,Sales,Headquarters,L2,Full-time,1.0,3789.0
+10664,M,1979,2022-02-01,Sales,Plant,L2,Full-time,1.0,4006.0
+10665,F,1982,2019-04-03,Sales,Headquarters,L1,Full-time,1.0,2973.0
+10666,M,1993,2020-10-10,Sales,Headquarters,L2,Full-time,1.0,3797.0
+10667,F,1977,2021-12-09,Sales,Headquarters,L1,Full-time,1.0,3390.0
+10668,F,1984,2021-12-05,Sales,Headquarters,L2,Part-time,0.6,2170.8
+10670,M,1977,2019-03-10,Sales,Headquarters,L2,Full-time,1.0,4281.0
+10671,M,1968,2019-12-09,Sales,Headquarters,L3,Full-time,1.0,4442.0
+10672,M,1993,2014-09-06,Sales,Headquarters,L1,Part-time,0.5,1588.0
+10673,M,1984,2011-01-11,Sales,Headquarters,L3,Full-time,1.0,4678.0
+10674,M,1966,2005-02-21,Sales,Headquarters,L4,Full-time,1.0,6019.0
+10675,M,1984,2012-04-26,Sales,Headquarters,L1,Full-time,1.0,3276.0
+10676,M,1993,2023-04-03,Sales ,Headquarters,L3,Full-time,1.0,4780.0
+10677,M,1969,2018-12-15,Sales,Headquarters,L2,Full-time,1.0,3334.0
+10678,M,1998,2018-01-12,Sales,Headquarters,L1,Full-time,1.0,2995.0
+10679,M,1974,2006-02-18,Sales,Headquarters,L1,Full-time,1.0,2871.0
+10680,F,1992,2020-12-01,Sales,Headquarters,L3,Part-time,0.5,2382.5
+10681,M,1970,2017-10-26,Sales,Headquarters,L2,Full-time,1.0,4114.0
+10682,M,1999,2022-04-21,Sales,Headquarters,L1,Full-time,1.0,3096.0
+10683,F,1978,2016-10-08,Sales ,Plant,L1,Full-time,1.0,2764.0
+10684,F,1983,2021-11-26,Sales ,Headquarters,L4,Full-time,1.0,6354.0
+10685,F,1993,2019-05-12,Sales,Headquarters,L2,Full-time,1.0,3567.0
+10686,M,1964,2020-02-01,Sales,Headquarters,L1,Full-time,1.0,2946.0
+10687,M,1979,2007-03-23,Sales,Headquarters,L4,Full-time,1.0,6362.0
+10688,F,2002,2022-09-11,Sales,Headquarters,L2,Full-time,1.0,3739.0
+10689,F,1964,2017-07-07,Sales,Headquarters,L1,Part-time,0.75,2388.75
+10690,M,1990,2015-07-03,Sales,Headquarters,L2,Full-time,1.0,3690.0
+10691,F,1996,2023-12-18,Sales,Headquarters,L4,Full-time,1.0,6827.0
+10692,M,1973,2004-11-08,Sales,Headquarters,L1,Full-time,1.0,2875.0
+10693,M,1979,2011-09-14,Sales,Headquarters,L3,Part-time,0.5,2254.0
+10694,F,1976,2020-05-05,Sales,Headquarters,L1,Full-time,1.0,3006.0
+10695,M,1990,2019-12-06,Sales,Headquarters,L3,Full-time,1.0,5022.0
+10696,M,2002,2022-11-14,Sales,Headquarters,L2,Full-time,1.0,4151.0
+10697,M,1994,2016-12-30,Sales,Headquarters,L2,Full-time,1.0,3683.0
+10698,M,1967,2012-12-18,Sales,Headquarters,L1,Full-time,1.0,2763.0
+10699,M,1983,2011-02-27,Sales,Headquarters,L1,Full-time,1.0,3416.0
+10700,M,1973,2003-03-21,Sales,Headquarters,L5,Full-time,1.0,8602.0
+10701,M,1985,2009-07-28,Finance & Controlling ,Headquarters,L2,Full-time,1.0,3811.0
+10702,F,1989,2021-01-15,Finance & Controlling,Headquarters,L2,Full-time,1.0,3644.0
+10703,F,1962,2005-01-24,Finance & Controlling,Headquarters,L3,Part-time,0.8,3760.8
+10704,M,1999,2019-06-29,Finance & Controlling,Headquarters,L2,Full-time,1.0,3940.0
+10705,M,1993,2017-11-24,Finance & Controlling,Plant,L1,Full-time,1.0,2996.0
+10706,F,1971,2012-04-15,Finance & Controlling,Headquarters,L2,Full-time,1.0,3727.0
+10707,M,1987,2013-01-07,Finance & Controlling,Headquarters,L2,Part-time,0.8,3151.2
+10708,F,1996,2023-01-02,Finance & Controlling,Headquarters,L1,Full-time,1.0,2747.0
+10709,F,1984,2013-12-04,Finance & Controlling,Headquarters,L2,Full-time,1.0,3859.0
+10710,M,1993,2018-01-04,Finance & Controlling,Headquarters,L3,Full-time,1.0,4469.0
+10711,M,1968,2010-01-16,Finance & Controlling,Headquarters,L5,Full-time,1.0,7951.0
+10712,D,1970,2022-05-22,Finance & Controlling,Headquarters,L5,Full-time,1.0,8272.0
+10713,M,1986,2014-01-02,Finance & Controlling,Headquarters,L2,Full-time,1.0,3569.0
+10714,F,1997,2023-10-29,Finance & Controlling ,Headquarters,L3,Full-time,1.0,5098.0
+10715,F,2003,2023-12-20,Finance & Controlling,Headquarters,L1,Full-time,1.0,2997.0
+10716,F,1989,2021-05-12,Finance & Controlling,Plant,L2,Full-time,1.0,3727.0
+10717,F,1995,2019-11-01,Finance & Controlling,Headquarters,L3,Part-time,0.75,3262.5
+10718,M,1967,2020-08-14,Finance & Controlling,Headquarters,L3,Part-time,0.75,3220.5
+10719,F,1969,2020-05-07,Finance & Controlling,Headquarters,L4,Part-time,0.75,5046.0
+10720,F,1971,2017-12-16,Finance & Controlling,Headquarters,L4,Full-time,1.0,5944.0
+10721,M,1965,2001-03-10,Finance & Controlling,Headquarters,L3,Full-time,1.0,5154.0
+10722,F,1995,2020-09-12,Finance & Controlling,Headquarters,L3,Full-time,1.0,4810.0
+10723,M,2001,2021-11-02,Finance & Controlling,Plant,L3,Full-time,1.0,4540.0
+10724,F,1981,2011-04-16,Finance & Controlling,Headquarters,L1,Full-time,1.0,3164.0
+10725,M,1965,2019-05-24,Finance & Controlling,Headquarters,L2,Full-time,1.0,3446.0
+10726,F,1970,2008-10-24,Finance & Controlling,Headquarters,L3,Part-time,0.5,2497.5
+10727,M,1994,2018-01-16,Finance & Controlling,Headquarters,L3,Full-time,1.0,4720.0
+10728,F,1974,2019-06-22,Finance & Controlling,Headquarters,L1,Part-time,0.5,1343.0
+10729,M,1991,2018-07-27,Finance & Controlling,Headquarters,L4,Part-time,0.8,4767.2
+10730,F,1971,2015-10-12,Finance & Controlling,Headquarters,L1,Part-time,0.6,1852.2
+10731,F,1969,2013-06-23,Finance & Controlling,Headquarters,L4,Full-time,1.0,6202.0
+10732,F,1963,2007-05-09,Finance & Controlling,Headquarters,L3,Full-time,1.0,4632.0
+10733,M,1965,2019-06-24,Finance & Controlling,Plant,L2,Full-time,1.0,3937.0
+10734,F,1980,2021-07-08,Finance & Controlling,Headquarters,L2,Full-time,1.0,3713.0
+10735,F,1997,2023-07-23,Finance & Controlling,Headquarters,L3,Full-time,1.0,4391.0
+10736,F,1993,2017-11-07,Finance & Controlling,Headquarters,L2,Part-time,0.8,2842.4
+10737,F,1989,2011-11-05,Finance & Controlling,Headquarters,L3,Full-time,1.0,4909.0
+10738,F,1963,2013-05-02,Finance & Controlling,Headquarters,L2,Full-time,1.0,3524.0
+10739,M,1986,2020-09-20,Finance & Controlling,Headquarters,L5,Part-time,0.6,5498.4
+10740,M,1998,2023-09-30,Finance & Controlling,Headquarters,L2,Full-time,1.0,3611.0
+10741,F,1974,2019-02-27,HR & Administration ,Headquarters,L3,Full-time,1.0,4151.0
+10742,F,1995,2020-12-24,HR & Administration,Headquarters,L1,Full-time,1.0,2951.0
+10743,F,1967,1997-08-05,HR & Administration,Headquarters,L1,Full-time,1.0,3107.0
+10744,F,2001,2023-02-05,HR & Administration,Headquarters,L2,Full-time,1.0,3419.0
+10745,F,2000,2022-03-15,HR & Administration,Headquarters,L1,Part-time,0.6,1660.8
+10746,F,1973,2014-09-10,HR & Administration,Plant,L2,Full-time,1.0,3308.0
+10747,F,1977,2017-05-20,HR & Administration,Headquarters,L2,Part-time,0.6,1933.2
+10748,F,1999,2022-08-10,HR & Administration,Headquarters,L3,Full-time,1.0,4379.0
+10749,F,1998,2020-10-03,HR & Administration,Headquarters,L4,Full-time,1.0,5323.0
+10750,F,1977,1996-07-28,HR & Administration,Headquarters,L1,Part-time,0.75,2223.75
+10751,F,1967,2002-01-04,HR & Administration,Plant,L1,Full-time,1.0,2774.0
+10752,F,1999,2020-09-16,HR & Administration,Headquarters,L2,Full-time,1.0,3443.0
+10753,F,1990,2023-05-24,HR & Administration,Headquarters,L2,Full-time,1.0,3462.0
+10754,M,1989,2014-09-05,HR & Administration,Headquarters,L4,Full-time,1.0,5906.0
+10755,F,1984,2017-06-30,HR & Administration,Headquarters,L3,Part-time,0.6,2800.2
+10756,F,1972,2023-05-14,HR & Administration,Headquarters,L2,Full-time,1.0,3187.0
+10757,F,1966,2009-08-21,HR & Administration ,Plant,L1,Full-time,1.0,3039.0
+10758,F,1995,2022-06-04,HR & Administration,Headquarters,L2,Part-time,0.5,1701.5
+10759,F,1989,2017-11-24,HR & Administration,Headquarters,L3,Full-time,1.0,4782.0
+10760,F,1983,2010-03-31,HR & Administration,Headquarters,L3,Full-time,1.0,4163.0
+10761,F,1986,2023-12-31,HR & Administration,Headquarters,L1,Part-time,0.75,2234.25
+10762,F,1972,2023-07-21,HR & Administration,Headquarters,L4,Full-time,1.0,6455.0
+10763,F,1983,2005-06-11,HR & Administration,Headquarters,L1,Part-time,0.75,2137.5
+10764,M,1994,2014-01-28,HR & Administration,Plant,L1,Full-time,1.0,3024.0
+10765,F,1986,2021-05-26,HR & Administration,Headquarters,L4,Full-time,1.0,5629.0
+10766,F,1997,2018-09-29,HR & Administration,Headquarters,L1,Part-time,0.8,2264.0
+10767,F,1998,2017-01-30,HR & Administration,Headquarters,L1,Full-time,1.0,2836.0
+10768,M,1966,2005-07-14,HR & Administration,Headquarters,L1,Full-time,1.0,2782.0
+10769,F,1971,2000-05-13,HR & Administration,Headquarters,L2,Full-time,1.0,3650.0
+10770,F,1965,2019-12-07,HR & Administration,Headquarters,L3,Part-time,0.75,3088.5
+10771,F,1969,2021-07-22,HR & Administration,Headquarters,L2,Part-time,0.5,1678.5
+10772,F,1968,1998-04-03,HR & Administration,Headquarters,L2,Full-time,1.0,3402.0
+10773,F,1994,2020-02-10,HR & Administration,Headquarters,L1,Full-time,1.0,3186.0
+10774,F,1993,2012-10-16,HR & Administration,Headquarters,L2,Part-time,0.8,2918.4
+10775,F,1983,2021-07-31,HR & Administration,Headquarters,L2,Full-time,1.0,3581.0
+10776,M,1980,2024-01-06,Production,Plant,L2,Full-time,1.0,3559.0
+10777,M,1993,2024-01-19,Production,Plant,L3,Part-time,0.75,3319.5
+10778,F,2005,2024-01-19,Production ,Plant,L2,Full-time,1.0,3482.0
+10779,M,1995,2024-01-14,Production,Plant,L1,Full-time,1.0,2824.0
+10780,M,2000,2024-01-24,Production,Plant,L1,Full-time,1.0,2913.0
+10781,M,1973,2024-01-23,Production,Plant,L2,Full-time,1.0,3496.0
+10782,M,1971,2024-01-22,Logistics,Plant,L1,Full-time,1.0,2831.0
+10783,M,1995,2024-01-08,Logistics,Plant,L1,Full-time,1.0,2707.0
+10784,M,2003,2024-01-21,Logistics,Plant,L1,Full-time,1.0,2795.0
+10785,M,2000,2024-01-31,Logistics,Plant,L3,Full-time,1.0,4481.0
+10786,M,1971,2024-01-08,Engineering,Headquarters,L2,Full-time,1.0,4251.0
+10787,M,1999,2024-01-26,Engineering,Headquarters,L2,Full-time,1.0,3911.0
+10788,F,1994,2024-01-19,Engineering,Plant,L3,Part-time,0.75,3879.75
+10789,M,1996,2024-01-31,IT,Headquarters,L4,Full-time,1.0,7522.0
+10790,M,1995,2024-02-19,Production,Plant,L1,Full-time,1.0,2682.0
+10791,F,1983,2024-02-18,Quality,Plant,L1,Full-time,1.0,2831.0
+10792,M,1986,2024-02-11,Engineering,Headquarters,L3,Full-time,1.0,5091.0
+10793,F,2002,2024-02-06,IT,Headquarters,L2,Part-time,0.6,2552.4
+10794,F,1999,2024-02-13,IT,Headquarters,L1,Part-time,0.8,2675.2
+10795,F,1987,2024-02-03,Sales,Plant,L1,Full-time,1.0,3047.0
+10796,F,2005,2024-02-24,Finance & Controlling,Headquarters,L2,Full-time,1.0,3877.0

@@ -1,0 +1,2073 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"dim_date\", \"dim_department\", \"dim_employee\", \"fact_headcount\", \"fact_hire\", \"fact_exit\", \"fact_absence\", \"attrition_risk\", \"attrition_drivers\", \"attrition_model_metrics\", \"attrition_fairness\", \"pay_gap_models\", \"pay_gap_by_level\", \"_Measures\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US"
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "38f2013a-57f9-460a-b005-4a1d52e0e4c2",
+        "fromColumn": "month_end",
+        "fromTable": "fact_headcount",
+        "toColumn": "month_end",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "5238a607-2ba1-4622-9bab-ca40d001215e",
+        "fromColumn": "department",
+        "fromTable": "fact_headcount",
+        "toColumn": "department",
+        "toTable": "dim_department"
+      },
+      {
+        "name": "a0443ab2-8910-493b-875e-24861a47aae2",
+        "fromColumn": "employee_id",
+        "fromTable": "fact_headcount",
+        "toColumn": "employee_id",
+        "toTable": "dim_employee"
+      },
+      {
+        "name": "e317356a-3674-45a5-9cd1-f1b95cf65db1",
+        "fromColumn": "month_end",
+        "fromTable": "fact_hire",
+        "toColumn": "month_end",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "4982de26-72bd-487c-a9e9-a63976069c0d",
+        "fromColumn": "department",
+        "fromTable": "fact_hire",
+        "toColumn": "department",
+        "toTable": "dim_department"
+      },
+      {
+        "name": "30628fef-8d02-43f6-9bf1-7059ab8349f0",
+        "fromColumn": "employee_id",
+        "fromTable": "fact_hire",
+        "toColumn": "employee_id",
+        "toTable": "dim_employee"
+      },
+      {
+        "name": "b7e271e5-2bda-4b5a-b356-948eb818ab01",
+        "fromColumn": "month_end",
+        "fromTable": "fact_exit",
+        "toColumn": "month_end",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "6c0725d4-3cb5-487f-aea0-6d84bedc64bc",
+        "fromColumn": "department",
+        "fromTable": "fact_exit",
+        "toColumn": "department",
+        "toTable": "dim_department"
+      },
+      {
+        "name": "a4e3f3f1-50a6-4581-9893-ca7b3e8437ef",
+        "fromColumn": "employee_id",
+        "fromTable": "fact_exit",
+        "toColumn": "employee_id",
+        "toTable": "dim_employee"
+      },
+      {
+        "name": "82dc4e15-5bbe-4c43-808e-258f98950cfb",
+        "fromColumn": "month_end",
+        "fromTable": "fact_absence",
+        "toColumn": "month_end",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "6cd74b96-6105-4499-b520-f4dac9ef00ca",
+        "fromColumn": "department",
+        "fromTable": "fact_absence",
+        "toColumn": "department",
+        "toTable": "dim_department"
+      },
+      {
+        "name": "490c3207-7a68-4220-adfc-cc4a9d34214c",
+        "fromColumn": "employee_id",
+        "fromTable": "fact_absence",
+        "toColumn": "employee_id",
+        "toTable": "dim_employee"
+      },
+      {
+        "name": "88252170-d550-4c77-939b-20da65a1efe2",
+        "fromColumn": "department",
+        "fromTable": "attrition_risk",
+        "toColumn": "department",
+        "toTable": "dim_department"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "dim_date",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "month_end",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "isKey": true,
+            "lineageTag": "8dbd0071-5961-48bd-a85b-9b7a6d000d64",
+            "sourceColumn": "month_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "2d5fe958-0a4e-4d34-9e54-ca8cc1053388",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_no",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "776027f3-e0ff-4225-952b-dad58a535d90",
+            "sourceColumn": "month_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "2c00f967-a4d7-4f60-ae76-500ab1bca86c",
+            "sourceColumn": "year_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3312af42-7b93-41a1-bbce-ac2ada43ddf1",
+            "sourceColumn": "quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "changedProperties": [
+              {
+                "property": "SortByColumn"
+              }
+            ],
+            "dataType": "string",
+            "expression": "FORMAT ( dim_date[month_end], \"MMM\" )",
+            "isDataTypeInferred": true,
+            "lineageTag": "677900ed-687a-452c-9a6a-7c7c374c6930",
+            "sortByColumn": "month_no",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "68167b9f-44a6-4a92-9f6b-600bd331c7fa",
+        "partitions": [
+          {
+            "name": "dim_date",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_dim_date = Source{[Schema=\"core\",Item=\"dim_date\"]}[Data]",
+                "in",
+                "    core_dim_date"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_department",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "department",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "8eeba4c4-2cf2-44b7-a21b-d1c4c104d137",
+            "sourceColumn": "department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "division",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "141cc36d-6b66-469e-9052-21bc3433ccc7",
+            "sourceColumn": "division",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cost_centre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "0a612979-079c-45d3-8b41-e2a1eefeab3f",
+            "sourceColumn": "cost_centre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "fe29df4b-2cbb-4619-a647-d294baeba769",
+        "partitions": [
+          {
+            "name": "dim_department",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_dim_department = Source{[Schema=\"core\",Item=\"dim_department\"]}[Data]",
+                "in",
+                "    core_dim_department"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_employee",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "employee_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "c7282c22-bfb2-46ff-aa41-2dbab677a47a",
+            "sourceColumn": "employee_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gender",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1f5a5805-589e-40c8-97e0-c9ba4ca33137",
+            "sourceColumn": "gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "birth_year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "85800beb-0b91-45f7-84d3-c2c61f8eed0e",
+            "sourceColumn": "birth_year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hire_date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "f44a3a5c-2ad8-4ab6-a967-04829663d673",
+            "sourceColumn": "hire_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "site",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f7193867-8022-42d7-83ca-7ae7c0c94050",
+            "sourceColumn": "site",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gender group",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "expression": "SWITCH ( dim_employee[gender], \"F\", \"Women\", \"M\", \"Men\", \"Diverse\" )",
+            "isDataTypeInferred": true,
+            "lineageTag": "421cd52f-5e50-4139-babd-0008264cfb2e",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "5ae9a67f-9174-4704-9edd-a951123aeae0",
+        "partitions": [
+          {
+            "name": "dim_employee",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_dim_employee = Source{[Schema=\"core\",Item=\"dim_employee\"]}[Data]",
+                "in",
+                "    core_dim_employee"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_headcount",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "month_end",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "51dab8ba-6ac3-4762-9543-5c8fa817daf3",
+            "sourceColumn": "month_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employee_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ae2e584e-4c07-45dc-9d2a-c591f5183f3d",
+            "sourceColumn": "employee_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "department",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "705d6eaf-cf64-4c24-94b2-506684d4a413",
+            "sourceColumn": "department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "job_level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ff55a41d-7338-415b-912b-6d88d660def3",
+            "sourceColumn": "job_level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "contract_type",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c23173a5-9eab-45fb-a014-85ea5da8dbd6",
+            "sourceColumn": "contract_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fte",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.00",
+            "lineageTag": "9a4cfc8b-3a7c-4328-9c1f-15bae3860646",
+            "sourceColumn": "fte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "monthly_salary",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0",
+            "lineageTag": "cf78923e-edb2-4b3c-9f48-80879a25cf1c",
+            "sourceColumn": "monthly_salary",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "salary_fte",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0",
+            "lineageTag": "eb3a0c5a-d29d-47fd-91f5-789ce9142627",
+            "sourceColumn": "salary_fte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "a7e10a92-cf47-4e76-84e3-4b867fb7a163",
+            "sourceColumn": "age",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age_band",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ab947024-7cd0-4a79-9839-f66bfb14d925",
+            "sourceColumn": "age_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tenure_years",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0",
+            "lineageTag": "6ca930d3-93af-415e-b4be-bb5126de7374",
+            "sourceColumn": "tenure_years",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "4afc73c1-20b5-4dbc-9cc0-8ed6b46e6580",
+        "partitions": [
+          {
+            "name": "fact_headcount",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_fact_headcount = Source{[Schema=\"core\",Item=\"fact_headcount\"]}[Data]",
+                "in",
+                "    core_fact_headcount"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_hire",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "employee_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "94026dd2-003a-432c-84de-2f150b496e16",
+            "sourceColumn": "employee_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hire_date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "ba391b3d-7fc6-4cd1-bd35-2c1cc3baf747",
+            "sourceColumn": "hire_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_end",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "de78e779-3c34-468f-bf52-31d5bd8375bb",
+            "sourceColumn": "month_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "department",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5e8c7984-8c45-4fe1-8696-6f7fb030ac53",
+            "sourceColumn": "department",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "967c66f6-5f40-40b5-b15e-1109b9e50e35",
+        "partitions": [
+          {
+            "name": "fact_hire",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_fact_hire = Source{[Schema=\"core\",Item=\"fact_hire\"]}[Data]",
+                "in",
+                "    core_fact_hire"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_exit",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "employee_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "9eaff741-613f-4104-81b9-bc1dcb309aab",
+            "sourceColumn": "employee_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "exit_date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "8ae207e6-274d-46a1-a20a-6ffa96a18d32",
+            "sourceColumn": "exit_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_end",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "c384fdb1-4d4b-4492-a86f-760baaf3554f",
+            "sourceColumn": "month_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "exit_reason",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "71062477-b199-4d50-aef3-52601e7eb0a6",
+            "sourceColumn": "exit_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "department",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "156d8a2c-d03e-449c-ab48-e537be1b11fd",
+            "sourceColumn": "department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tenure_years",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0",
+            "lineageTag": "56aaf4ac-ecfa-4824-9b3f-30aab5b4cc64",
+            "sourceColumn": "tenure_years",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "first_year_leaver",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "boolean",
+            "lineageTag": "51ec2548-1edb-400f-9315-9ae665f987a8",
+            "sourceColumn": "first_year_leaver",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Tenure band order",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "expression": [
+              "SWITCH ( TRUE (),",
+              "    ISBLANK ( fact_exit[tenure_years] ), 6,",
+              "    fact_exit[tenure_years] < 1, 1,",
+              "    fact_exit[tenure_years] < 3, 2,",
+              "    fact_exit[tenure_years] < 5, 3,",
+              "    fact_exit[tenure_years] < 10, 4,",
+              "    5 )"
+            ],
+            "isDataTypeInferred": true,
+            "lineageTag": "cd9f3081-90d9-4903-a3df-ea5df12b66cc",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Tenure band",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "changedProperties": [
+              {
+                "property": "SortByColumn"
+              }
+            ],
+            "dataType": "string",
+            "expression": [
+              "SWITCH ( fact_exit[Tenure band order],",
+              "    1, \"under 1 year\", 2, \"1-3 years\", 3, \"3-5 years\", 4, \"5-10 years\", 5, \"10+ years\",",
+              "    \"unknown\" )"
+            ],
+            "isDataTypeInferred": true,
+            "lineageTag": "4e87a92f-64cd-4556-8ba3-7e8f74ced4ff",
+            "sortByColumn": "Tenure band order",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "c94a685b-16b6-4bd7-a151-a6c527a3b4bb",
+        "partitions": [
+          {
+            "name": "fact_exit",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_fact_exit = Source{[Schema=\"core\",Item=\"fact_exit\"]}[Data]",
+                "in",
+                "    core_fact_exit"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_absence",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "employee_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "77356978-468d-4089-9a1b-0b6c6cece5fc",
+            "sourceColumn": "employee_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_end",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "b14ef525-961a-42b4-9536-f6ff9f247578",
+            "sourceColumn": "month_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "department",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e6fafa45-002e-470e-ae64-240e77af9a36",
+            "sourceColumn": "department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sick_days",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "2b9d91fb-a438-4b35-92c7-f2bd186ffb18",
+            "sourceColumn": "sick_days",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "planned_days",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "8923e812-81b5-4d07-a3b9-69e2fb330ee8",
+            "sourceColumn": "planned_days",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "f615b385-f490-4add-b363-81bb7391b360",
+        "partitions": [
+          {
+            "name": "fact_absence",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    core_fact_absence = Source{[Schema=\"core\",Item=\"fact_absence\"]}[Data]",
+                "in",
+                "    core_fact_absence"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attrition_risk",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "employee_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "2eb448e4-78af-4241-90e8-2de42867185c",
+            "sourceColumn": "employee_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "department",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "67f2c7a1-0e44-4642-9639-45a997f5edc1",
+            "sourceColumn": "department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "job_level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "83c09965-47d4-47fa-8948-2c7b0d5a51c4",
+            "sourceColumn": "job_level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "contract_type",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f792ad6d-a459-4117-84d1-7b0d34a27796",
+            "sourceColumn": "contract_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tenure_years",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0",
+            "lineageTag": "b1fff07f-1a54-40f5-8b58-2ee185a27e83",
+            "sourceColumn": "tenure_years",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "risk_score",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "44932918-75ea-4d0d-a478-e0509de87173",
+            "sourceColumn": "risk_score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "risk_band",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ef84fddd-6567-4462-a32a-185b8d286cdf",
+            "sourceColumn": "risk_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scored_on",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "3a91d3a6-d619-4de6-a9eb-59dc4c791e22",
+            "sourceColumn": "scored_on",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "abab3be0-a905-4e9a-bd40-f59359cd9cd3",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "84446abf-903c-46bb-b54a-b228e6031c46",
+        "partitions": [
+          {
+            "name": "attrition_risk",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    mart_attrition_risk = Source{[Schema=\"mart\",Item=\"attrition_risk\"]}[Data]",
+                "in",
+                "    mart_attrition_risk"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attrition_drivers",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "driver_group",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4d2a829f-b63b-4512-aeb0-043642836ddd",
+            "sourceColumn": "driver_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "driver",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "da78d365-06f2-4ce2-bb03-df4a0fc8a4d3",
+            "sourceColumn": "driver",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "odds_ratio",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.00",
+            "lineageTag": "4bec23b2-f7ca-4dc3-9a71-be1b0521d0df",
+            "sourceColumn": "odds_ratio",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ci_low",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "37de6087-245c-4b5a-9ab9-380ab8fa084b",
+            "sourceColumn": "ci_low",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ci_high",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "8a465deb-e2f7-4398-bceb-cecaf7851810",
+            "sourceColumn": "ci_high",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "p_value",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "52f068fe-cda9-45a1-a7a8-15c3dca40343",
+            "sourceColumn": "p_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "significant",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "boolean",
+            "lineageTag": "c7460414-d998-47ae-ab5f-6423811d002d",
+            "sourceColumn": "significant",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "685aecde-612f-4701-bb50-017824c11bb9",
+        "partitions": [
+          {
+            "name": "attrition_drivers",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    mart_attrition_drivers = Source{[Schema=\"mart\",Item=\"attrition_drivers\"]}[Data]",
+                "in",
+                "    mart_attrition_drivers"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attrition_model_metrics",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "model",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "15996f95-c7de-44b6-942d-8b6ea8618bd5",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "train_cutoffs",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e2538595-c7b2-4f2a-a9e2-8deddc94e00b",
+            "sourceColumn": "train_cutoffs",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "test_cutoff",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "486b9699-f61c-44c4-b830-175c45161b0c",
+            "sourceColumn": "test_cutoff",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "test_employees",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "7e772ea9-ba62-4ea4-b5cf-41fb5ff1ead5",
+            "sourceColumn": "test_employees",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "test_resignations",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ca694983-d65d-4bf4-a20f-5f4e85806281",
+            "sourceColumn": "test_resignations",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "auc",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "7fbe988d-b3a5-4d11-aec7-f46d2fabff00",
+            "sourceColumn": "auc",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "top20_capture",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "d4634bd1-bba8-4ba2-a47f-7470d65d443e",
+            "sourceColumn": "top20_capture",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "used_for_scoring",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "boolean",
+            "lineageTag": "e951cacd-4aa3-46ea-9dc9-bc00a70d853d",
+            "sourceColumn": "used_for_scoring",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "fe2ed3c9-d8e9-4046-92e3-6a8f1ae3dee4",
+        "partitions": [
+          {
+            "name": "attrition_model_metrics",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    mart_attrition_model_metrics = Source{[Schema=\"mart\",Item=\"attrition_model_metrics\"]}[Data]",
+                "in",
+                "    mart_attrition_model_metrics"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attrition_fairness",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "group_type",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b01a36ff-8dd1-492c-a1ff-61c7b28f6641",
+            "sourceColumn": "group_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "group_value",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "08d0af25-b8a1-427e-b937-f3a13b3c0924",
+            "sourceColumn": "group_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employees",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "72b91712-c899-4de6-a0eb-dc462835130a",
+            "sourceColumn": "employees",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual_rate",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "bfead548-f47f-4f8b-9129-e3b6f1b99712",
+            "sourceColumn": "actual_rate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "predicted_rate",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "fe785901-6443-4de2-a3e9-151c890811be",
+            "sourceColumn": "predicted_rate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "note",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "0397d3ba-2b15-4d4c-92b8-48579f76cf1d",
+            "sourceColumn": "note",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Group order",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "expression": [
+              "SWITCH ( attrition_fairness[group_value],",
+              "    \"F\", 1, \"M\", 2, \"D\", 3, \"under 30\", 4, \"30-39\", 5, \"40-49\", 6, \"50-55\", 7, \"over 55\", 8, 9 )"
+            ],
+            "isDataTypeInferred": true,
+            "lineageTag": "80fab956-5609-4f78-8a44-2f4c1325138c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Group",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "changedProperties": [
+              {
+                "property": "SortByColumn"
+              }
+            ],
+            "dataType": "string",
+            "expression": [
+              "SWITCH ( attrition_fairness[group_value],",
+              "    \"F\", \"Women\", \"M\", \"Men\", \"D\", \"Diverse\", attrition_fairness[group_value] )"
+            ],
+            "isDataTypeInferred": true,
+            "lineageTag": "d79c0eb7-8d18-4156-a407-5b91f09f9d8d",
+            "sortByColumn": "Group order",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "b82bb418-c8e6-499c-8123-ea305847ce8d",
+        "partitions": [
+          {
+            "name": "attrition_fairness",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    mart_attrition_fairness = Source{[Schema=\"mart\",Item=\"attrition_fairness\"]}[Data]",
+                "in",
+                "    mart_attrition_fairness"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "pay_gap_models",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "step",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "315442ed-8b0a-4dd9-b45d-06483b6cb103",
+            "sourceColumn": "step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "controls",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "fb3502e7-f353-4c34-a58f-162e9976d943",
+            "sourceColumn": "controls",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employees",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "c140ec88-30e8-4f4b-847d-067fb7823db0",
+            "sourceColumn": "employees",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gap_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "f65be8a2-be52-4225-b482-d197e58faf78",
+            "sourceColumn": "gap_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ci_low",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "ff20a4ea-532a-4db2-b366-1b73a1d265c9",
+            "sourceColumn": "ci_low",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ci_high",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "b8b6ded1-849b-4562-8535-6195189cc7fa",
+            "sourceColumn": "ci_high",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "p_value",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "fbdc9b09-5b1d-49f4-95ae-b49c231daba9",
+            "sourceColumn": "p_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "r_squared",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.000",
+            "lineageTag": "4d3574c1-b6de-442a-800f-7f42b63b1da0",
+            "sourceColumn": "r_squared",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3331e72f-b5c0-4b26-8006-6f4f89aa540d",
+        "partitions": [
+          {
+            "name": "pay_gap_models",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    mart_pay_gap_models = Source{[Schema=\"mart\",Item=\"pay_gap_models\"]}[Data]",
+                "in",
+                "    mart_pay_gap_models"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "pay_gap_by_level",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "job_level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d0355a21-2645-4ce4-b5fd-da3129a04977",
+            "sourceColumn": "job_level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "women",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "81533421-0626-4a76-bd79-e85c6783cba0",
+            "sourceColumn": "women",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "men",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "b0d51fdd-df84-428d-a929-201a12a11f73",
+            "sourceColumn": "men",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "median_pay_women",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0",
+            "lineageTag": "54ddfadb-745a-48b6-b77a-de7227e0d3a5",
+            "sourceColumn": "median_pay_women",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "median_pay_men",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0",
+            "lineageTag": "a451ef21-e2dd-4530-aa4d-7be915e21526",
+            "sourceColumn": "median_pay_men",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "share_women",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "4e4928da-fc19-4eb2-98b8-d7e907f7dce1",
+            "sourceColumn": "share_women",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "median_gap_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.0%",
+            "lineageTag": "353737cd-f502-4a10-be3d-b9ae5abcafee",
+            "sourceColumn": "median_gap_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "e17985eb-81df-4312-b3ad-55d5b2278839",
+        "partitions": [
+          {
+            "name": "pay_gap_by_level",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    mart_pay_gap_by_level = Source{[Schema=\"mart\",Item=\"pay_gap_by_level\"]}[Data]",
+                "in",
+                "    mart_pay_gap_by_level"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Column1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "changedProperties": [
+              {
+                "property": "IsHidden"
+              }
+            ],
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "939b97fc-bc4b-423e-9666-b14884e6fb6b",
+            "sourceColumn": "Column1",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "33337f2a-9c9f-4be9-ad5b-b8776a09b111",
+        "measures": [
+          {
+            "name": "Headcount",
+            "displayFolder": "Workforce",
+            "expression": [
+              "VAR m = MAX ( dim_date[month_end] )",
+              "RETURN",
+              "    CALCULATE ( COUNTROWS ( fact_headcount ), dim_date[month_end] = m )"
+            ],
+            "formatString": "#,0",
+            "lineageTag": "65a18cc6-fad9-44c6-8438-eaf20bd65d5b"
+          },
+          {
+            "name": "FTE",
+            "displayFolder": "Workforce",
+            "expression": [
+              "VAR m = MAX ( dim_date[month_end] )",
+              "RETURN",
+              "    CALCULATE ( SUM ( fact_headcount[fte] ), dim_date[month_end] = m )"
+            ],
+            "formatString": "#,0.0",
+            "lineageTag": "38bfbc74-b5e4-43d6-b77d-734769ecc4d9"
+          },
+          {
+            "name": "Avg headcount",
+            "displayFolder": "Workforce",
+            "expression": "AVERAGEX ( VALUES ( dim_date[month_end] ), CALCULATE ( COUNTROWS ( fact_headcount ) ) )",
+            "formatString": "#,0.0",
+            "lineageTag": "11f1c6e0-6ac6-4886-a7df-9d45dcff1914"
+          },
+          {
+            "name": "Months in selection",
+            "displayFolder": "Workforce",
+            "expression": "COUNTROWS ( VALUES ( dim_date[month_end] ) )",
+            "formatString": "0",
+            "lineageTag": "c1e4f29e-d39e-4453-9da8-9d4c8194dd65"
+          },
+          {
+            "name": "Women share",
+            "displayFolder": "Workforce",
+            "expression": "DIVIDE ( CALCULATE ( [Headcount], dim_employee[gender] = \"F\" ), [Headcount] )",
+            "formatString": "0.0%",
+            "lineageTag": "babf1c7c-a58d-4a70-ba4b-564ee721973d"
+          },
+          {
+            "name": "Part-time share",
+            "displayFolder": "Workforce",
+            "expression": "DIVIDE ( CALCULATE ( [Headcount], fact_headcount[contract_type] = \"Part-time\" ), [Headcount] )",
+            "formatString": "0.0%",
+            "lineageTag": "69430138-681a-450b-9210-e6ecae5b00e2"
+          },
+          {
+            "name": "Avg pay per FTE",
+            "displayFolder": "Pay",
+            "expression": [
+              "VAR m = MAX ( dim_date[month_end] )",
+              "RETURN",
+              "    CALCULATE ( AVERAGE ( fact_headcount[salary_fte] ), dim_date[month_end] = m )"
+            ],
+            "formatString": "#,0",
+            "lineageTag": "6c000933-04c1-4106-8f09-0f83c3934de1"
+          },
+          {
+            "name": "Hires",
+            "displayFolder": "Movement",
+            "expression": "COUNTROWS ( fact_hire )",
+            "formatString": "#,0",
+            "lineageTag": "f1e55895-f3d8-47fe-aa99-3788066bd0fb"
+          },
+          {
+            "name": "Leavers",
+            "displayFolder": "Movement",
+            "expression": "COUNTROWS ( fact_exit )",
+            "formatString": "#,0",
+            "lineageTag": "c614cde0-5469-47eb-92ed-0f4b59171450"
+          },
+          {
+            "name": "Resignations",
+            "displayFolder": "Movement",
+            "expression": "CALCULATE ( [Leavers], fact_exit[exit_reason] = \"Voluntary\" )",
+            "formatString": "#,0",
+            "lineageTag": "dd4e1930-fee9-400f-9159-e7b68831c9d5"
+          },
+          {
+            "name": "Turnover rate (annualised)",
+            "displayFolder": "Movement",
+            "expression": "DIVIDE ( [Leavers], [Avg headcount] ) * DIVIDE ( 12, [Months in selection] )",
+            "formatString": "0.0%",
+            "lineageTag": "8d319d67-764b-493d-b9a5-6b41654764ce"
+          },
+          {
+            "name": "Resignation rate (annualised)",
+            "displayFolder": "Movement",
+            "expression": "DIVIDE ( [Resignations], [Avg headcount] ) * DIVIDE ( 12, [Months in selection] )",
+            "formatString": "0.0%",
+            "lineageTag": "66b31036-8279-48ba-be08-b0629ee5ef11"
+          },
+          {
+            "name": "First-year share of resignations",
+            "displayFolder": "Movement",
+            "expression": "DIVIDE ( CALCULATE ( [Resignations], fact_exit[first_year_leaver] = TRUE () ), [Resignations] )",
+            "formatString": "0.0%",
+            "lineageTag": "34e1dfb9-7269-4cc0-95bb-dd1f5049f1fd"
+          },
+          {
+            "name": "Absence rate",
+            "displayFolder": "Absence",
+            "expression": "DIVIDE ( SUM ( fact_absence[sick_days] ), SUM ( fact_absence[planned_days] ) )",
+            "formatString": "0.0%",
+            "lineageTag": "d7031249-9462-4afb-8d77-4b6ee152aa46"
+          },
+          {
+            "name": "Sick days",
+            "displayFolder": "Absence",
+            "expression": "SUM ( fact_absence[sick_days] )",
+            "formatString": "#,0",
+            "lineageTag": "d5aadce6-27ee-4292-9ac6-2a269a78b072"
+          },
+          {
+            "name": "Planned days",
+            "displayFolder": "Absence",
+            "expression": "SUM ( fact_absence[planned_days] )",
+            "formatString": "#,0",
+            "lineageTag": "09f5a59c-676a-4da7-bfce-90e89f38c53c"
+          },
+          {
+            "name": "Raw pay gap",
+            "displayFolder": "Pay",
+            "expression": "CALCULATE ( MAX ( pay_gap_models[gap_pct] ), pay_gap_models[step] = \"1 Raw gap\" )",
+            "formatString": "0.0%",
+            "lineageTag": "5ef6acbf-8bcc-4344-b155-d56304939012"
+          },
+          {
+            "name": "Adjusted pay gap",
+            "displayFolder": "Pay",
+            "expression": "CALCULATE ( MAX ( pay_gap_models[gap_pct] ), pay_gap_models[step] = \"4 Adjusted gap\" )",
+            "formatString": "0.0%",
+            "lineageTag": "017ec353-0e5a-4597-acbb-c157b27c4991"
+          },
+          {
+            "name": "Pay gap",
+            "displayFolder": "Pay",
+            "expression": "MAX ( pay_gap_models[gap_pct] )",
+            "formatString": "0.0%",
+            "lineageTag": "b9a1ab3d-4446-497e-9528-023ee318d444"
+          },
+          {
+            "name": "High-risk employees",
+            "displayFolder": "Retention risk",
+            "expression": "CALCULATE ( COUNTROWS ( attrition_risk ), attrition_risk[risk_band] = \"High\" )",
+            "formatString": "#,0",
+            "lineageTag": "cf80a9b4-dfd1-4e84-94e8-db35b64ad6bd"
+          },
+          {
+            "name": "Model AUC (test)",
+            "displayFolder": "Retention risk",
+            "expression": "CALCULATE ( MAX ( attrition_model_metrics[auc] ), attrition_model_metrics[used_for_scoring] = TRUE () )",
+            "formatString": "0.00",
+            "lineageTag": "ff6c266d-7cae-42db-af18-a19f7550876c"
+          },
+          {
+            "name": "Resignations found in top 20 %",
+            "displayFolder": "Retention risk",
+            "expression": "CALCULATE ( MAX ( attrition_model_metrics[top20_capture] ), attrition_model_metrics[used_for_scoring] = TRUE () )",
+            "formatString": "0%",
+            "lineageTag": "483902c1-03ef-4526-bc19-f29bd74410c9"
+          },
+          {
+            "name": "Actually resigned",
+            "displayFolder": "Retention risk",
+            "expression": "IF ( MAX ( attrition_fairness[employees] ) < 30, BLANK (), MAX ( attrition_fairness[actual_rate] ) )",
+            "formatString": "0.0%",
+            "lineageTag": "6ed8add9-fe7b-4e2f-81f0-cddc14c1d1a0"
+          },
+          {
+            "name": "Model average risk",
+            "displayFolder": "Retention risk",
+            "expression": "IF ( MAX ( attrition_fairness[employees] ) < 30, BLANK (), MAX ( attrition_fairness[predicted_rate] ) )",
+            "formatString": "0.0%",
+            "lineageTag": "825641f8-8404-4b55-b428-8f3f76c0a121"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"i44FAA==\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"Column1\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
