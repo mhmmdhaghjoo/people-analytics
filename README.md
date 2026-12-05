@@ -1,6 +1,6 @@
 # People analytics: Python, SQL and Power BI
 
-**English** · [Deutsch](README.de.md)
+**English** · [Deutsch](README.de.md) · [![tests](https://github.com/mhmmdhaghjoo/people-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/mhmmdhaghjoo/people-analytics/actions/workflows/tests.yml)
 
 > Case study: [mhmmdhaghjoo.github.io/people-analytics](https://mhmmdhaghjoo.github.io/people-analytics/) · Author: [Mohammad Haghjoo](https://www.linkedin.com/in/mhmmdhaghjoo/) on LinkedIn
 
