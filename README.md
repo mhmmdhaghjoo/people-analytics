@@ -1,5 +1,7 @@
 # People analytics: Python, SQL and Power BI
 
+> Case study: [mhmmdhaghjoo.github.io/people-analytics](https://mhmmdhaghjoo.github.io/people-analytics/) · Author: [Mohammad Haghjoo](https://www.linkedin.com/in/mhmmdhaghjoo/) on LinkedIn
+
 An HR reporting pipeline for a fictional manufacturer with about 800 employees, built the way it would run in
 a company:
 
