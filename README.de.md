@@ -8,8 +8,8 @@ Eine HR-Reporting-Pipeline für einen fiktiven Hersteller mit etwa 800 Beschäft
 
 1. **Python** bereinigt 24 monatliche HR-Exporte in zwei Formaten, weil das HR-System im Januar 2025 gewechselt wurde.
 2. **PostgreSQL** enthält ein Sternschema. Acht Datenqualitätsprüfungen müssen bestehen, bevor etwas berichtet wird.
-3. **Python** liest aus der Datenbank, rechnet ein Kündigungsrisiko-Modell und eine Analyse der Entgeltlücke und schreibt die Ergebnisse zurück.
-4. **Power BI** berichtet darauf: fünf Seiten für HR und Führungskräfte.
+3. **Python** liest aus der Datenbank, trainiert ein Fluktuationsrisiko-Modell, analysiert die Entgeltlücke und schreibt die Ergebnisse zurück.
+4. **Power BI** setzt darauf auf: fünf Seiten für HR und Führungskräfte.
 
 **Tools:** Python (pandas, statsmodels, scikit-learn, matplotlib, seaborn, psycopg, SQLAlchemy, pytest) · PostgreSQL 16 · Power BI (DAX, PBIP)
 
@@ -20,9 +20,9 @@ Eine HR-Reporting-Pipeline für einen fiktiven Hersteller mit etwa 800 Beschäft
 |---|---|
 | Wie viele Personen gehen? | **Die Fluktuation sank von 18,1 % im Jahr 2024 auf 14,3 % im Jahr 2025.** Die Eigenkündigungen sanken von 13,5 % auf 9,9 % des durchschnittlichen Personalbestands. |
 | Wo? | **Die IT verlor 2024 durch Eigenkündigungen 35 % ihres durchschnittlichen Personalbestands**; 2025 halbierte sich die Quote. Die Logistik bleibt in beiden Jahren hoch (18 % und 15 %). |
-| Wann? | **Ein Drittel der Kündigungen (63 von 185) passiert im ersten Jahr.** Das weist auf Einstellung und Onboarding hin, die günstigste Stelle zum Handeln. |
+| Wann? | **Ein Drittel der Eigenkündigungen (63 von 185) passiert im ersten Jahr.** Das weist auf Einstellung und Onboarding hin, die günstigste Stelle zum Handeln. |
 | Fehlzeiten? | **6,3 % der geplanten Tage insgesamt, 7,1 % in der Schichtarbeit** gegenüber etwa 5 % sonst. Der Januar liegt etwa doppelt so hoch wie der August; das Werk braucht also eine Vertretung im Winter, keinen gleichmäßigen Puffer. |
-| Lassen sich Kündigungen vorhersehen? | **Teilweise.** Auf einem späteren Stichtag als beim Training erreicht das Modell eine AUC von 0,74. Die 20 % mit dem höchsten Risikowert enthalten 43 % der Personen, die gekündigt haben, gegenüber 28 % bei einem Abteilungsdurchschnitt. |
+| Lassen sich Eigenkündigungen vorhersehen? | **Teilweise.** Auf einem späteren Stichtag als beim Training erreicht das Modell eine AUC von 0,74. Die 20 % mit dem höchsten Risikowert enthalten 43 % der Personen, die gekündigt haben, gegenüber 28 % bei einem Abteilungsdurchschnitt. |
 | Ist das Modell fair? | **Nicht für alle.** Es lässt das Alter weg und bewertet Personen über 55 deshalb etwa viermal zu hoch (8,7 % vorhergesagt, 2,4 % tatsächlich). Das wird im Bericht gezeigt, nicht versteckt. |
 | Entgeltlücke? | **4,8 % unbereinigt, 1,9 % bereinigt** (95-%-Intervall 0,6–3,1 %) bei gleicher Hierarchiestufe, Abteilung, Betriebszugehörigkeit und gleichem Alter. Der größte Teil der unbereinigten Lücke kommt von weniger Frauen auf den oberen Stufen: 29 % auf L1, 12 % auf L5. |
 
@@ -58,11 +58,11 @@ Jede Korrektur wird in `stg.load_log` gezählt, damit die Zahlen in SQL geprüft
 ## Die Analyse
 Die vollständige Auswertung mit allen Tabellen und Diagrammen steht in [notebooks/01_people_analytics.ipynb](notebooks/01_people_analytics.ipynb) (Englisch). Das Notebook ist mit seinen Ausgaben gespeichert, GitHub zeigt also alles, ohne es auszuführen.
 
-**Kündigungsrisiko** ([analysis/attrition.py](analysis/attrition.py))
+**Fluktuationsrisiko** ([analysis/attrition.py](analysis/attrition.py))
 - Die Merkmale kommen aus einer SQL-Funktion, `mart.attrition_features(cutoff)`. Sie liefert nur, was am Stichtag bekannt war, und dazu, ob die Person in den nächsten 12 Monaten gekündigt hat.
-- Trainiert wird auf drei Quartalsenden 2024, getestet auf dem 31.12.2024, also zeitlich später. Eine zufällige Aufteilung würde dieselbe Person auf beide Seiten bringen.
+- Trainiert wird auf drei Quartalsenden 2024, getestet auf dem 31.12.2024, also zeitlich später. Eine zufällige Aufteilung würde dieselbe Person auf beide Seiten bringen. Ganz unabhängig ist auch die zeitliche Aufteilung nicht: Die Zwölfmonatsfenster des letzten Trainingsstichtags und des Teststichtags überschneiden sich um neun Monate, und das bessere Modell wurde auf diesem Test ausgewählt. Die AUC von 0,74 ist deshalb eine Obergrenze.
 - Die logistische Regression wird mit Gradient Boosting und mit einem Abteilungsdurchschnitt als Vergleichswert verglichen. Das Modell mit der besseren Test-AUC bewertet die aktuellen Beschäftigten.
-- Die Einflussfaktoren kommen aus einem Logit-Modell mit nach Beschäftigten geclusterten Standardfehlern. Nur ein Effekt ist eindeutig: Personen über 55 kündigen seltener. Das Notebook sagt offen, dass etwa 100 Kündigungen pro Jahr zu wenige sind, um den Rest sicher zu bestimmen.
+- Die Einflussfaktoren kommen aus einem Logit-Modell mit nach Beschäftigten geclusterten Standardfehlern. Nur ein Effekt ist eindeutig: Personen über 55 kündigen seltener. Das Notebook sagt offen, dass etwa 100 Eigenkündigungen pro Jahr zu wenige sind, um den Rest sicher zu bestimmen.
 - Geschlecht und Alter werden für die Bewertung nicht genutzt, und das Modell wird gegen beide geprüft. Ohne das Alter liegt es bei älteren Beschäftigten falsch; das Notebook erklärt, warum das eine Entscheidung für HR und Betriebsrat ist, nicht für die Analystin oder den Analysten allein.
 
 | Fairness-Prüfung | Modelltest auf einem späteren Stichtag |
@@ -87,7 +87,7 @@ Die vollständige Auswertung mit allen Tabellen und Diagrammen steht in [noteboo
 | | |
 |---|---|
 | ![Fluktuation](reports/powerbi/2_turnover.jpg) | ![Fehlzeiten](reports/powerbi/3_absence.jpg) |
-| ![Entgelt und Diversität](reports/powerbi/4_pay_diversity.jpg) | ![Kündigungsrisiko](reports/powerbi/5_retention_risk.jpg) |
+| ![Entgelt und Diversität](reports/powerbi/4_pay_diversity.jpg) | ![Fluktuationsrisiko](reports/powerbi/5_retention_risk.jpg) |
 
 ## Ausführen
 Voraussetzungen: Python 3.12, PostgreSQL 16 und Power BI Desktop für den Bericht.
@@ -121,14 +121,14 @@ Das Notebook öffnet sich in VS Code oder Jupyter mit dem `.venv`-Kernel. Danach
 | `data/generate_data.py`, `data/source/` | Generator für synthetische Daten (Seed 42) und seine Ausgabe: 24 Exporte, Austritte, Fehlzeiten |
 | `pipeline/` | Bereinigung, Datenbankfunktionen, der Lauf mit einem Befehl |
 | `sql/` | Schema, Sternschema, Views und die Merkmalsfunktion, Datenqualitätsprüfungen |
-| `analysis/` | Kündigungsrisiko-Modell, Analyse der Entgeltlücke, Diagrammstil |
+| `analysis/` | Fluktuationsrisiko-Modell, Analyse der Entgeltlücke, Diagrammstil |
 | `notebooks/` | Die erzählende Analyse, mit Ausgaben gespeichert |
 | `powerbi/` | Das Power-BI-Projekt (PBIP) |
 | `reports/` | Diagramme aus dem Notebook und Screenshots des Berichts |
 | `tests/` | pytest-Tests |
 
 ## Zu den Daten
-Alles in `data/` wird von `data/generate_data.py` erzeugt: kein echtes Unternehmen, keine echten Personen, keine Namen. Der Generator legt Muster bewusst an: mehr Kündigungen im ersten Jahr und in der IT, weniger über 55, Fehlzeitenspitzen im Winter, weniger Frauen auf oberen Stufen und ein kleiner Entgeltunterschied innerhalb der Stufen. Die Analyse liest diese Einstellungen nicht. Sie muss die Muster in den Daten finden, und wo sie das nicht kann (die Tabelle der Einflussfaktoren), sagt die Auswertung das.
+Alles in `data/` wird von `data/generate_data.py` erzeugt: kein echtes Unternehmen, keine echten Personen, keine Namen. Der Generator legt Muster bewusst an: mehr Eigenkündigungen im ersten Jahr und in der IT, weniger über 55, Fehlzeitenspitzen im Winter, weniger Frauen auf oberen Stufen und ein kleiner Entgeltunterschied innerhalb der Stufen. Die Analyse liest diese Einstellungen nicht. Sie muss die Muster in den Daten finden, und wo sie das nicht kann (die Tabelle der Einflussfaktoren), sagt die Auswertung das.
 
 ## Lizenz
 Code und Berichtsdateien: [MIT](LICENSE). Die generierten Daten fallen unter dieselbe Lizenz.

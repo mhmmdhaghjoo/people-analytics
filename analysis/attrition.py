@@ -6,7 +6,7 @@ date and whether the person resigned in the 12 months after it. Four quarterly c
 
 1. Drivers: logistic regression (statsmodels) on all four cutoffs, standard errors clustered by employee because
    the same person appears up to four times. Reported as odds ratios with 95 % intervals.
-2. Honest test: train on the first three cutoffs, test on the last one (later in time, no overlap in outcome).
+2. Honest test: train on the first three cutoffs, test on the last one (later in time; its 12-month outcome window still overlaps the last training cutoff by nine months).
    Logistic regression vs gradient boosting.
 3. Fairness: the scoring model does not use gender or age. On the test cutoff we compare predicted with actual
    resignation rates by gender and age band, to see whether the model systematically over- or under-rates a group.

@@ -67,7 +67,7 @@ GitHub shows everything without running it.
 
 **Resignation risk** ([analysis/attrition.py](analysis/attrition.py))
 - Features come from a SQL function, `mart.attrition_features(cutoff)`. It returns only what was known on the cutoff date, plus whether the person resigned in the next 12 months.
-- The model is trained on three quarter-end dates in 2024 and tested on 31 Dec 2024, which is later in time. A random split would put the same person on both sides.
+- The model is trained on three quarter-end dates in 2024 and tested on 31 Dec 2024, which is later in time. A random split would put the same person on both sides. The time split is not fully independent either: the 12-month outcome windows of the last training date and the test date overlap by nine months, and the better model was chosen on this test, so the AUC of 0.74 is an upper estimate.
 - Logistic regression is compared with gradient boosting and with a department-average baseline. The model with the better test AUC scores current employees.
 - Drivers come from a logit with standard errors clustered by employee. Only one effect is clear: people over 55 resign less. The notebook says plainly that about 100 resignations a year are too few to pin down the rest.
 - Gender and age are not used for scoring, and the model is checked against both. Leaving age out makes it wrong for older employees; the notebook explains why this is a decision for HR and the works council, not for the analyst alone.
