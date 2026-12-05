@@ -141,3 +141,6 @@ generator builds in patterns on purpose: higher resignation in the first year an
 absence peaks, fewer women at upper job levels and a small pay difference within levels. The analysis does not
 read those settings. It has to find the patterns in the data, and where it cannot (the drivers table), the write-up
 says so.
+
+## Licence
+Code and report files: [MIT](LICENSE). The generated data is covered by the same licence.
