@@ -46,7 +46,7 @@ DRIVER_LABELS = {
 def load_features(cutoffs: list[str]) -> pd.DataFrame:
     from pipeline import db
 
-    sql = text("SELECT * FROM mart.attrition_features(CAST(:cutoff AS date))")
+    sql = text("SELECT * FROM mart.attrition_features(CAST(:cutoff AS date)) ORDER BY employee_id")
     with db.engine().connect() as conn:
         frames = [pd.read_sql_query(sql, conn, params={"cutoff": c}).assign(cutoff=pd.Timestamp(c)) for c in cutoffs]
     return prepare(pd.concat(frames, ignore_index=True))
@@ -167,7 +167,7 @@ def run() -> dict:
     from pipeline import db
 
     labelled = load_features(TRAIN_CUTOFFS + [TEST_CUTOFF])
-    current_date = db.query("SELECT max(month_end)::text AS d FROM core.dim_date")["d"].iloc[0]
+    current_date = db.query("SELECT CONVERT(char(10), MAX(month_end), 23) AS d FROM core.dim_date")["d"].iloc[0]
     current = load_features([current_date])
 
     drv = drivers(labelled)

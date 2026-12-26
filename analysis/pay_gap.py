@@ -27,7 +27,7 @@ STEPS = [
 SQL = """
 SELECT h.employee_id, e.gender, h.department, h.job_level, h.salary_fte, h.tenure_years, h.age
 FROM core.fact_headcount h
-JOIN core.dim_employee e USING (employee_id)
+JOIN core.dim_employee e ON e.employee_id = h.employee_id
 WHERE h.month_end = (SELECT max(month_end) FROM core.dim_date)
 """
 
