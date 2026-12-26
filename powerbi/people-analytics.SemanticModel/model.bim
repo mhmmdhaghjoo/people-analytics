@@ -236,7 +236,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_dim_date = Source{[Schema=\"core\",Item=\"dim_date\"]}[Data]",
                 "in",
                 "    core_dim_date"
@@ -307,7 +307,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_dim_department = Source{[Schema=\"core\",Item=\"dim_department\"]}[Data]",
                 "in",
                 "    core_dim_department"
@@ -424,7 +424,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_dim_employee = Source{[Schema=\"core\",Item=\"dim_employee\"]}[Data]",
                 "in",
                 "    core_dim_employee"
@@ -608,7 +608,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_fact_headcount = Source{[Schema=\"core\",Item=\"fact_headcount\"]}[Data]",
                 "in",
                 "    core_fact_headcount"
@@ -702,7 +702,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_fact_hire = Source{[Schema=\"core\",Item=\"fact_hire\"]}[Data]",
                 "in",
                 "    core_fact_hire"
@@ -884,7 +884,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_fact_exit = Source{[Schema=\"core\",Item=\"fact_exit\"]}[Data]",
                 "in",
                 "    core_fact_exit"
@@ -986,7 +986,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    core_fact_absence = Source{[Schema=\"core\",Item=\"fact_absence\"]}[Data]",
                 "in",
                 "    core_fact_absence"
@@ -1142,7 +1142,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    mart_attrition_risk = Source{[Schema=\"mart\",Item=\"attrition_risk\"]}[Data]",
                 "in",
                 "    mart_attrition_risk"
@@ -1269,7 +1269,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    mart_attrition_drivers = Source{[Schema=\"mart\",Item=\"attrition_drivers\"]}[Data]",
                 "in",
                 "    mart_attrition_drivers"
@@ -1407,7 +1407,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    mart_attrition_model_metrics = Source{[Schema=\"mart\",Item=\"attrition_model_metrics\"]}[Data]",
                 "in",
                 "    mart_attrition_model_metrics"
@@ -1561,7 +1561,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    mart_attrition_fairness = Source{[Schema=\"mart\",Item=\"attrition_fairness\"]}[Data]",
                 "in",
                 "    mart_attrition_fairness"
@@ -1702,7 +1702,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    mart_pay_gap_models = Source{[Schema=\"mart\",Item=\"pay_gap_models\"]}[Data]",
                 "in",
                 "    mart_pay_gap_models"
@@ -1829,7 +1829,7 @@
             "source": {
               "expression": [
                 "let",
-                "    Source = PostgreSQL.Database(\"localhost\", \"people_analytics\"),",
+                "    Source = Sql.Database(\"localhost\", \"people_analytics\"),",
                 "    mart_pay_gap_by_level = Source{[Schema=\"mart\",Item=\"pay_gap_by_level\"]}[Data]",
                 "in",
                 "    mart_pay_gap_by_level"

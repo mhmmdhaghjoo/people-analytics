@@ -7,11 +7,11 @@
 Eine HR-Reporting-Pipeline für einen fiktiven Hersteller mit etwa 800 Beschäftigten, so aufgebaut, wie sie in einem Unternehmen laufen würde:
 
 1. **Python** bereinigt 24 monatliche HR-Exporte in zwei Formaten, weil das HR-System im Januar 2025 gewechselt wurde.
-2. **PostgreSQL** enthält ein Sternschema. Acht Datenqualitätsprüfungen müssen bestehen, bevor etwas berichtet wird.
+2. **SQL Server** (T-SQL) enthält ein Sternschema. Acht Datenqualitätsprüfungen müssen bestehen, bevor etwas berichtet wird.
 3. **Python** liest aus der Datenbank, trainiert ein Fluktuationsrisiko-Modell, analysiert die Entgeltlücke und schreibt die Ergebnisse zurück.
 4. **Power BI** setzt darauf auf: fünf Seiten für HR und Führungskräfte.
 
-**Tools:** Python (pandas, statsmodels, scikit-learn, matplotlib, seaborn, psycopg, SQLAlchemy, pytest) · PostgreSQL 16 · Power BI (DAX, PBIP)
+**Tools:** Python (pandas, statsmodels, scikit-learn, matplotlib, seaborn, pymssql, SQLAlchemy, pytest) · SQL Server 2022 (T-SQL) · Power BI (DAX, PBIP)
 
 ![Power-BI-Übersichtsseite](reports/powerbi/1_overview.jpg)
 
@@ -74,7 +74,7 @@ Die vollständige Auswertung mit allen Tabellen und Diagrammen steht in [noteboo
 ![Entgeltlücke](reports/figures/pay_gap.png)
 
 ## Power-BI-Bericht
-`powerbi/people-analytics.pbip` ist ein Power-BI-Projekt (PBIP): Das Modell und jede Seite sind reine Textdateien, Änderungen sind also in Git sichtbar. Das Modell importiert die Core- und Mart-Tabellen aus PostgreSQL und hat 24 DAX-Measures. Zum Beispiel wird der Personalbestand im letzten Monat jeder Auswahl genommen, und die Fluktuation wird auf ein Jahr hochgerechnet, damit ein einzelnes Jahr und beide Jahre zusammen vergleichbar sind.
+`powerbi/people-analytics.pbip` ist ein Power-BI-Projekt (PBIP): Das Modell und jede Seite sind reine Textdateien, Änderungen sind also in Git sichtbar. Das Modell importiert die Core- und Mart-Tabellen aus SQL Server und hat 24 DAX-Measures. Zum Beispiel wird der Personalbestand im letzten Monat jeder Auswahl genommen, und die Fluktuation wird auf ein Jahr hochgerechnet, damit ein einzelnes Jahr und beide Jahre zusammen vergleichbar sind.
 
 | Seite | Inhalt |
 |---|---|
@@ -90,7 +90,7 @@ Die vollständige Auswertung mit allen Tabellen und Diagrammen steht in [noteboo
 | ![Entgelt und Diversität](reports/powerbi/4_pay_diversity.jpg) | ![Fluktuationsrisiko](reports/powerbi/5_retention_risk.jpg) |
 
 ## Ausführen
-Voraussetzungen: Python 3.12, PostgreSQL 16 und Power BI Desktop für den Bericht.
+Voraussetzungen: Python 3.12, SQL Server 2022 (die kostenlose Developer-Edition reicht; gemischte Anmeldung und TCP/IP auf Port 1433 einschalten) und Power BI Desktop für den Bericht.
 
 ```powershell
 python -m venv .venv
@@ -100,9 +100,9 @@ pip install -r requirements.txt          # oder: conda env create -f environment
 
 Einen Login und eine Datenbank nur für dieses Projekt anlegen:
 1. `setup/create_role.example.sql` nach `setup/create_role.local.sql` kopieren und ein Passwort wählen.
-2. Als postgres-Superuser ausführen:
+2. Als SQL-Server-Administrator ausführen:
    ```powershell
-   psql -U postgres -f setup/create_role.local.sql
+   sqlcmd -S localhost -E -C -b -i setup/create_role.local.sql
    ```
 3. `.env.example` nach `.env` kopieren und dort dasselbe Passwort eintragen.
 
@@ -111,8 +111,11 @@ Einen Login und eine Datenbank nur für dieses Projekt anlegen:
 ```powershell
 python data/generate_data.py      # optional: die Dateien in data/source sind bereits eingecheckt
 python -m pipeline.run_all        # bereinigen -> laden -> Sternschema -> Prüfungen -> Analyse
+python -m pipeline.verify         # Datenbank mit den Ergebnissen oben vergleichen
 python -m pytest -q               # Tests für Bereinigungs- und Analysefunktionen (keine Datenbank nötig)
 ```
+GitHub Actions führt das alles bei jedem Push gegen einen temporären SQL-Server-2022-Container aus.
+
 Das Notebook öffnet sich in VS Code oder Jupyter mit dem `.venv`-Kernel. Danach `powerbi/people-analytics.pbip` öffnen und auf Aktualisieren klicken. Wenn Power BI fragt, mit dem Projekt-Login anmelden.
 
 ## Aufbau des Repositorys

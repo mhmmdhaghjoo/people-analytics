@@ -1,4 +1,4 @@
-"""Run the whole pipeline: clean files -> PostgreSQL staging -> star schema -> checks -> analysis tables.
+"""Run the whole pipeline: clean files -> SQL Server staging -> star schema -> checks -> analysis tables.
 
 From the repository root:  python -m pipeline.run_all
 """
