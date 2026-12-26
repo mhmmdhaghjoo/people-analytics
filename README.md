@@ -8,11 +8,11 @@ An HR reporting pipeline for a fictional manufacturer with about 800 employees, 
 a company:
 
 1. **Python** cleans 24 monthly HR exports that come in two formats, because the HR system changed in January 2025.
-2. **PostgreSQL** holds a star schema. Eight data-quality checks must pass before anything is reported.
+2. **SQL Server** (T-SQL) holds a star schema. Eight data-quality checks must pass before anything is reported.
 3. **Python** reads from the database, runs a resignation-risk model and a gender pay-gap analysis, and writes the results back.
 4. **Power BI** reports on all of it: five pages for HR and managers.
 
-**Tools:** Python (pandas, statsmodels, scikit-learn, matplotlib, seaborn, psycopg, SQLAlchemy, pytest) · PostgreSQL 16 · Power BI (DAX, PBIP)
+**Tools:** Python (pandas, statsmodels, scikit-learn, matplotlib, seaborn, pymssql, SQLAlchemy, pytest) · SQL Server 2022 (T-SQL) · Power BI (DAX, PBIP)
 
 ![Power BI overview page](reports/powerbi/1_overview.jpg)
 
@@ -84,7 +84,7 @@ controlling for job level also hides any difference in promotions.
 
 ## Power BI report
 `powerbi/people-analytics.pbip` is a Power BI project (PBIP): the model and every page are plain text files,
-so changes show up in Git. The model imports the core tables and the mart tables from PostgreSQL, with 24 DAX
+so changes show up in Git. The model imports the core tables and the mart tables from SQL Server, with 24 DAX
 measures. For example, headcount is taken at the last month of any selection, and turnover is annualised so
 that a single year and the full two years can be compared.
 
@@ -102,7 +102,7 @@ that a single year and the full two years can be compared.
 | ![Pay and diversity](reports/powerbi/4_pay_diversity.jpg) | ![Retention risk](reports/powerbi/5_retention_risk.jpg) |
 
 ## Run it
-Requirements: Python 3.12, PostgreSQL 16, and Power BI Desktop for the report.
+Requirements: Python 3.12, SQL Server 2022 (the free Developer edition is enough; turn on mixed-mode sign-in and TCP/IP on port 1433), and Power BI Desktop for the report.
 
 ```powershell
 python -m venv .venv
@@ -112,9 +112,9 @@ pip install -r requirements.txt          # or: conda env create -f environment.y
 
 Create a login and a database used only for this project:
 1. Copy `setup/create_role.example.sql` to `setup/create_role.local.sql` and choose a password.
-2. Run it as the postgres superuser:
+2. Run it as a SQL Server administrator:
    ```powershell
-   psql -U postgres -f setup/create_role.local.sql
+   sqlcmd -S localhost -E -C -b -i setup/create_role.local.sql
    ```
 3. Copy `.env.example` to `.env` and put the same password there.
 
@@ -123,8 +123,11 @@ Both `.local.sql` and `.env` are ignored by Git.
 ```powershell
 python data/generate_data.py      # optional: the files in data/source are already committed
 python -m pipeline.run_all        # clean -> load -> star schema -> checks -> analysis
+python -m pipeline.verify         # compare the database with the results above
 python -m pytest -q               # tests for cleaning and analysis helpers (no database needed)
 ```
+GitHub Actions runs all of this on every push against a temporary SQL Server 2022 container.
+
 The notebook opens in VS Code or Jupyter with the `.venv` kernel. Then open `powerbi/people-analytics.pbip` and click Refresh. Sign in with the project login when Power BI asks.
 
 ## Repository layout
