@@ -1,0 +1,2 @@
+# GitHub language bar: the SQL is T-SQL
+*.sql linguist-language=TSQL
