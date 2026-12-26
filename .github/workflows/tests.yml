@@ -2,7 +2,6 @@ name: tests
 
 on:
   push:
-    branches: [main]
   pull_request:
 
 jobs:
@@ -18,3 +17,40 @@ jobs:
         run: pip install -r requirements.txt
       - name: Run tests (no database needed)
         run: python -m pytest -q
+
+  sql-server:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start SQL Server 2022
+        run: |
+          # throwaway passwords for this run only
+          SQLCMDPASSWORD="Ci1-$(openssl rand -hex 16)"
+          MSSQL_PASSWORD="Ci2-$(openssl rand -hex 16)"
+          echo "::add-mask::$SQLCMDPASSWORD"
+          echo "::add-mask::$MSSQL_PASSWORD"
+          echo "SQLCMDPASSWORD=$SQLCMDPASSWORD" >> "$GITHUB_ENV"
+          echo "MSSQL_PASSWORD=$MSSQL_PASSWORD" >> "$GITHUB_ENV"
+          docker run -d --name mssql -p 127.0.0.1:1433:1433 -e ACCEPT_EULA=Y -e MSSQL_PID=Developer \
+            -e MSSQL_SA_PASSWORD="$SQLCMDPASSWORD" mcr.microsoft.com/mssql/server:2022-latest
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Create the login and the database
+        run: |
+          for i in $(seq 1 40); do
+            docker exec -e SQLCMDPASSWORD mssql /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -Q "SELECT 1" > /dev/null 2>&1 && break
+            sleep 3
+          done
+          sed "s/choose-a-password/$MSSQL_PASSWORD/" setup/create_role.example.sql \
+            | docker exec -i -e SQLCMDPASSWORD mssql /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b
+      - name: Run the pipeline
+        run: python -m pipeline.run_all
+      - name: Compare with the reported results
+        run: python -m pipeline.verify
+      - name: Run the notebook
+        run: MPLBACKEND=agg jupyter nbconvert --to notebook --execute --output-dir /tmp notebooks/01_people_analytics.ipynb
